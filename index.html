@@ -175,7 +175,7 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding:30px 16px;b
 </div>
 <p>Notice the common move across all three. Module 8 says art follows hidden structure (transformations that keep shape). Module 9 says social decisions follow hidden structure too, and that structure has provable limits: no voting method, and no apportionment method, can be perfect. Module 12 then turns the lens on mathematics itself: if math is a human construct, then culture, money and politics shape who gets to learn and create it.</p>
 <nav class="toc" aria-label="Learn sections">
-<a href="#m5">M5 Numbers</a><a href="#m5-deep">M5 in depth</a><a href="#m6">M6 Geometries</a><a href="#m6-three">Euclidean vs non-Euclidean</a><a href="#m6-traps">M6 exam traps</a><a href="#m8">M8 Arts</a><a href="#m8-deep">Artworks &amp; tessellations</a><a href="#m8-more">M8 in depth</a><a href="#m8-music">Music</a><a href="#m8-dance">Dance</a><a href="#m8-weave">Weaving &amp; architecture</a><a href="#m8-poem">Poems</a>
+<a href="#sx-guide">★ How the final tests you</a><a href="#m5">M5 Numbers</a><a href="#m5-deep">M5 in depth</a><a href="#m6">M6 Geometries</a><a href="#m6-three">Euclidean vs non-Euclidean</a><a href="#m6-traps">M6 exam traps</a><a href="#m8">M8 Arts</a><a href="#m8-deep">Artworks &amp; tessellations</a><a href="#m8-more">M8 in depth</a><a href="#m8-music">Music</a><a href="#m8-dance">Dance</a><a href="#m8-weave">Weaving &amp; architecture</a><a href="#m8-poem">Poems</a>
 <a href="#m9-vote">Voting</a><a href="#m9-society">Voting &amp; society</a><a href="#m9-wv-exam">Power shortcuts</a><a href="#m9-fair">Fairness &amp; Arrow</a><a href="#m9-power">Weighted voting</a><a href="#m9-banzhaf">Banzhaf</a><a href="#m9-appo">Apportionment</a><a href="#m9-div">Divisor methods</a>
 <a href="#m9-appo-deep">Apportionment in depth</a><a href="#m9-deep">Method vs criteria</a><a href="#m9-mistakes">Common mistakes</a><a href="#m12">M12 Issues</a><a href="#m12-deep">M12 in depth</a><a href="#m12-data">PH data</a><a href="#m12-essay">Essay prep</a><a href="#lab">Practice lab →</a>
 </nav>
@@ -448,6 +448,33 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding:30px 16px;b
 <tr><td>Sphere ≅ cube ≅ basketball</td><td>Sphere vs doughnut</td></tr></tbody></table></div>
 <h4>Möbius strip</h4>
 <p>Take a strip of paper, give one end a <strong>half-twist</strong>, and tape the ends. The result has <strong>one side and one edge</strong>. Draw a line down the middle: you return to the start having covered "both" sides without lifting the pen. Cut along that line: you get <em>one</em> longer loop, not two. It has two full twists and is two-sided. Only an odd number of half-twists makes a one-sided strip. Poincaré systematized topology in 1895 (<em>Analysis Situs</em>); Cantor, Euler, Fréchet, Hausdorff, Möbius and Riemann contributed.</p>
+</div>
+
+<h3 id="sx-guide">How the final exam tests you (2019 Final, Set A)</h3>
+<div class="card">
+<p>The 2019 final has three parts: <strong>25 always-true/false items</strong>, <strong>15 multiple-choice items with an "E: not among the choices" option</strong>, and <strong>2 short essays</strong> (50 points). All 40 objective items are in the Quiz (filter "2019 Samplex") with full solutions. Here are the patterns behind them.</p>
+<h4>Pattern 1: "always TRUE" means it must hold in every case</h4>
+<p>One counterexample makes it False. "All similar triangles are congruent" fails in Euclidean geometry → False, even though it's true in elliptic geometry. "The heaviest player is the most powerful" fails for [51: 48, 47, 5] → False.</p>
+<h4>Pattern 2: swapped definitions</h4>
+<p>The examiner gives the right definition with the wrong name. Memorize the pairs: unanimity ↔ monotonicity; Condorcet (beats everyone head-to-head) ↔ "wins the pairwise method"; retrogression (vertical axis) ↔ inversion (horizontal axis); Playfair (exactly one) ↔ hyperbolic (at least two); elliptic (&gt; 180°) ↔ hyperbolic (&lt; 180°).</p>
+<h4>Pattern 3: postulates vs common notions</h4>
+<div class="vs"><div><h4>Postulates (about geometry)</h4>1 line between two points · 2 extend a segment · 3 any circle · 4 all <strong>right</strong> angles equal · 5 parallel postulate</div><div><h4>Common notions (about equality in general)</h4>equals to the same thing are equal · equals added/subtracted to equals · things that coincide are equal · the whole is greater than the part</div></div>
+<p>"All angles are equal" is a trap version of Postulate 4 (it's only <em>right</em> angles).</p>
+<h4>Pattern 4: topology with everyday objects and letters</h4>
+<p><strong>Method:</strong> count holes (tunnels you could pass a string through) and pieces. Ignore thickness, length, sharp corners and bumps.</p>
+<div class="tablewrap"><table><thead><tr><th>Object</th><th>Holes</th><th>Why</th></tr></thead><tbody>
+<tr><td>Spoon, fork, knife, plate, ball, cube, bowl</td><td>0</td><td>Fork tines are prongs that don't reconnect, so they're bumps, not loops</td></tr>
+<tr><td>Mug, cup with handle, doughnut, ring, key with a ring hole</td><td>1</td><td>The handle is the hole; the cup's inside is just a dent</td></tr>
+<tr><td>Kettle / teapot (handle + spout)</td><td>2 (most analyses)</td><td>Handle hole + the tunnel from the spout tip through the body to the opening</td></tr>
+<tr><td>Scissors, eyeglass frames</td><td>2</td><td>Two finger loops / two lens rims</td></tr></tbody></table></div>
+<p><strong>Capital letters</strong> (sans-serif): 0 holes: C E F G H I J K L M N S T U V W X Y Z · 1 hole: A D O P Q R · 2 holes: B. Strict topology also cares about branch points (T and L differ), but exams usually just count holes, as in LOVE / HATE / FATE (one hole each) vs LIFE (none).</p>
+<h4>Pattern 5: "E: not among the choices" is a real option</h4>
+<p>Three of 15 items in 2019 most likely have E as the answer: <strong>#34</strong> (all four players have equal power), <strong>#35</strong> (the elimination ends in a 19–19 tie), <strong>#40</strong> (2³ − 1 = 7 coalitions, not listed). Always finish the computation before trusting the choices.</p>
+<h4>Pattern 6: weighted voting at a glance</h4>
+<ul><li><strong>Valid?</strong> Need total/2 &lt; q ≤ total. [21: 9, 8, 2, 1] has total 20 &lt; 21 → invalid.</li><li><strong>Equal power check:</strong> in [44: 22, 21, 20, 19], no pair reaches 44 but every triple does, so the players are interchangeable → equal power.</li><li><strong>Coalitions:</strong> N players → 2ᴺ − 1 coalitions (11 → 2047).</li><li><strong>Dictator present</strong> → only the dictator has veto; everyone else is a dummy.</li></ul>
+<h4>Part III, item 1 (model answer, ~95 words): How are math and the arts related?</h4>
+<p class="poem" style="white-space:normal">Mathematics and the arts both create and explore patterns. Artists use mathematical transformations to balance unity and variation: composers translate, invert and reverse melodies (Bach's crab canon), choreographers use translation, reflection, rotation and glide, and weavers repeat symmetric motifs, as in the UP Sablay. Mathematics also becomes the subject of art, as in Escher's tessellations and Möbius strip, the fractals in Dalí's <em>The Face of War</em>, and the turbulent swirls of van Gogh's <em>The Starry Night</em>. Even poetry follows structure, from 5-7-5 haiku to Fibonacci poems. Both disciplines value precision, creativity and the search for order.</p>
+<p><strong>Part III, item 2</strong> asked for five titles of Math 10 student films screened that semester. That depends on your own class's screening, so list the films your block saw (yours included).</p>
 </div>
 
 <h3 id="m6-traps">9. Exam traps for Module 6</h3>
@@ -1374,7 +1401,7 @@ Symmetry we wear</textarea>
 <div class="row" role="group" aria-label="Mock exam settings">
 <label for="mkN" style="font-weight:600">Items</label><select id="mkN" class="btn"><option>20</option><option selected>30</option><option>50</option></select>
 <label for="mkT" style="font-weight:600">Timer</label><select id="mkT" class="btn"><option value="0">Off</option><option value="60" selected>1 min / item</option><option value="45">45 s / item</option></select>
-<label for="mkF" style="font-weight:600">Focus</label><select id="mkF" class="btn"><option value="all">All modules</option><option value="exam">Exam-style only</option><option value="geo">Geometry (M6)</option><option value="soc">Voting &amp; power (M9)</option><option value="arts">Arts (M8)</option><option value="weak">My weakest topics</option></select>
+<label for="mkF" style="font-weight:600">Focus</label><select id="mkF" class="btn"><option value="all">All modules</option><option value="sx">2019 final samplex</option><option value="exam">Exam-style only</option><option value="geo">Geometry (M6)</option><option value="soc">Voting &amp; power (M9)</option><option value="arts">Arts (M8)</option><option value="weak">My weakest topics</option></select>
 <button class="btn primary" type="button" id="mkStart">Start mock exam</button>
 </div>
 <p id="mkHist" class="mono" style="font-size:.85rem;color:var(--muted)"></p>
@@ -1572,6 +1599,46 @@ function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random
 /* ---------- quiz data ---------- */
 // s: section, t: mc|id|ps, q, o, a (index) | acc (accepted), ex
 const Q=[
+{s:"sx",t:"mc",q:"[2019 Final #1] Playfair's Axiom states: through P not on l, there exist at least two lines through P parallel to l.",o:["True","False"],a:1,ex:"Playfair says EXACTLY ONE parallel. 'At least two' is the hyperbolic postulate."},
+{s:"sx",t:"mc",q:"[#2] All similar triangles are congruent triangles.",o:["True","False"],a:1,ex:"Not always: in Euclidean geometry similar triangles can differ in size. (Only in hyperbolic/elliptic does similar ⇒ congruent.) 'Always true' items fail if any geometry breaks them."},
+{s:"sx",t:"mc",q:"[#3] Two figures are topologically equivalent if one can be stretched, shrunk, twisted or bent into the same shape as the other.",o:["True","False"],a:0,ex:"That's the definition."},
+{s:"sx",t:"mc",q:"[#4] Triangles do not exist in non-Euclidean geometry.",o:["True","False"],a:1,ex:"They exist; their angle sums just differ (< 180° hyperbolic, > 180° elliptic)."},
+{s:"sx",t:"mc",q:"[#5] Playfair's axiom is a negation of Euclid's fifth postulate.",o:["True","False"],a:1,ex:"It's an equivalent form."},
+{s:"sx",t:"mc",q:"[#6] There are no parallel lines in hyperbolic geometry.",o:["True","False"],a:1,ex:"That's elliptic. Hyperbolic has infinitely many."},
+{s:"sx",t:"mc",q:"[#7] A mug and a kettle are topologically equivalent.",o:["True","False"],a:1,ex:"Most likely False. A mug has 1 hole (the handle). A kettle has the handle hole PLUS the spout, which makes a tunnel from the spout tip into the body and out the top opening, a second hole. Count holes: 1 ≠ 2."},
+{s:"sx",t:"mc",q:"[#8] In elliptic geometry, the sum of the interior angles of a triangle is less than 180°.",o:["True","False"],a:1,ex:"Elliptic: MORE than 180°. Less is hyperbolic."},
+{s:"sx",t:"mc",q:"[#9] In hyperbolic geometry, through P not on l there is only one line parallel to l.",o:["True","False"],a:1,ex:"Only one is Euclidean. Hyperbolic: infinitely many."},
+{s:"sx",t:"mc",q:"[#10] The Babylonians approximated π as 3.",o:["True","False"],a:0,ex:"Circumference ≈ 3 × diameter."},
+{s:"sx",t:"mc",q:"[#11] In elliptic geometry, triangles with equal corresponding angle measures are congruent.",o:["True","False"],a:0,ex:"In curved geometries the angles fix the size (AAA ⇒ congruent)."},
+{s:"sx",t:"mc",q:"[#12] A fork is topologically equivalent to a spoon.",o:["True","False"],a:0,ex:"Neither has a hole; the tines are just stretched-out bumps (no closed loop). Both ≅ a disk."},
+{s:"sx",t:"mc",q:"[#13] A haiku has three lines: 5, 7, 5 syllables.",o:["True","False"],a:0,ex:"5-7-5."},
+{s:"sx",t:"mc",q:"[#14] Retrogression is the musical equivalent of reflection about a horizontal axis.",o:["True","False"],a:1,ex:"Retrogression reverses time → VERTICAL axis. Horizontal axis = inversion."},
+{s:"sx",t:"mc",q:"[#15] M.C. Escher is a Dutch graphic artist known for using irregular polygons in tessellations.",o:["True","False"],a:0,ex:"As stated in Module 8."},
+{s:"sx",t:"mc",q:"[#16] Vicente Manansala is a Filipino National Artist known for transparent cubism.",o:["True","False"],a:0,ex:"Correct."},
+{s:"sx",t:"mc",q:"[#17] Monotonicity Criterion: \"If every individual prefers a certain option to another, then so must the resulting societal choice.\"",o:["True","False"],a:1,ex:"That's UNANIMITY. Monotonicity: if X wins and voters change only in X's favor, X still wins."},
+{s:"sx",t:"mc",q:"[#18] [21: 9, 8, 2, 1] is a valid weighted voting system.",o:["True","False"],a:1,ex:"Total = 20 < quota 21, so no motion can ever pass. Invalid (it's the module's own example)."},
+{s:"sx",t:"mc",q:"[#19] The Condorcet criterion states that the candidate who wins under the pairwise comparison method should be the winner.",o:["True","False"],a:1,ex:"Condorcet: a candidate who beats EVERY other one-on-one should win. The pairwise-method winner (most points) need not have beaten everyone."},
+{s:"sx",t:"mc",q:"[#20] In a weighted voting system, the player with the most weight is the most powerful player.",o:["True","False"],a:1,ex:"Not always: [51: 48, 47, 5] gives equal power."},
+{s:"sx",t:"mc",q:"[#21] Arrow's impossibility theorem states that no voting method can satisfy all the fairness criteria.",o:["True","False"],a:1,ex:"Likely False as worded: Arrow needs THREE OR MORE alternatives and ranked methods; with two candidates majority rule satisfies everything (see #25). If your instructor reads it loosely it may be keyed True, so learn the precise statement."},
+{s:"sx",t:"mc",q:"[#22] People with more votes in a weighted voting system will always have more power.",o:["True","False"],a:1,ex:"Weight ≠ power: dummies can have many votes ([51: 26, 26, 26, 22])."},
+{s:"sx",t:"mc",q:"[#23] A player with veto power will always be a dummy when there is a dictator in the group.",o:["True","False"],a:1,ex:"If there's a dictator, the dictator is the ONLY player with veto power (others combined < q), and the dictator is not a dummy. Everyone else is a dummy without veto."},
+{s:"sx",t:"mc",q:"[#24] A committee of 11 people can form a total of 2047 coalitions.",o:["True","False"],a:0,ex:"2¹¹ − 1 = 2048 − 1 = 2047."},
+{s:"sx",t:"mc",q:"[#25] Any voting method will always be fair when there are only two alternatives.",o:["True","False"],a:0,ex:"Intended True: Arrow's paradoxes need 3+ alternatives; with two, majority rule satisfies the fairness criteria (May's theorem). Calibrated note: a silly rule like 'loser wins' would be unfair, but the intended reading is standard methods."},
+{s:"sx",t:"mc",q:"[#26] Which is a Euclidean POSTULATE?",o:["If equals are added to equals, the wholes are equal","Things that coincide are equal","A finite straight line can be produced continuously in a straight line","The whole is greater than the part","None of these"],a:2,ex:"C is Postulate 2. A, B, D are COMMON NOTIONS (axioms), not postulates. Know the difference: postulates are about geometry (lines, circles, angles); common notions are about equality in general."},
+{s:"sx",t:"mc",q:"[#27] The first mathematician to calculate Earth's circumference:",o:["Archimedes","Eratosthenes","Pythagoras","Thales","None of these"],a:1,ex:"Eratosthenes."},
+{s:"sx",t:"mc",q:"[#28] All are true in Euclidean geometry EXCEPT:",o:["A straight line can be drawn from any point to any point","A circle can be drawn with any center and radius","All angles are equal to one another","A finite straight line can be produced continuously","None of these"],a:2,ex:"Postulate 4 says all RIGHT angles are equal, not all angles."},
+{s:"sx",t:"mc",q:"[#29] Which word is NOT topologically equivalent to the others?",o:["LOVE","HATE","FATE","LIFE","None of these"],a:3,ex:"Count holes in capital letters: LOVE has O (1 hole); HATE and FATE have A (1 hole); LIFE has no letter with a hole (0). LIFE is the odd one out."},
+{s:"sx",t:"mc",q:"[#30] Which transformation produces topologically equivalent shapes?",o:["Expanding","Cutting","Piercing","Merging points","None of these"],a:0,ex:"Expanding (stretching) is allowed; cutting, piercing and merging change holes or pieces."},
+{s:"sx",t:"mc",q:"[#31] Which geometric transformation does NOT have a music counterpart?",o:["Translation","Reflection about a vertical axis","Rotation about 90°","Dilation with scale factor < 1","None of these"],a:2,ex:"Only the 180° rotation (retrograde inversion) has one. A 90° turn would swap time and pitch axes, which is meaningless musically."},
+{s:"sx",t:"mc",q:"[#32] Which is NOT a type of symmetry choreographers use?",o:["Glide","Translation","Inversion","Rotation","None of these"],a:2,ex:"The four dance symmetries: translation, reflection, rotation, glide. Inversion is a MUSIC term."},
+{s:"sx",t:"mc",q:"[#33] Which method eliminates the candidate with the fewest 1st-place votes round by round?",o:["Plurality","Borda count","Pairwise comparisons","Plurality with elimination","None of these"],a:3,ex:"Plurality with elimination."},
+{s:"sx",t:"ps",q:"[#34] In [44: 22, 21, 20, 19], which player has the least power?",o:["Player 1","Player 2","Player 3","Player 4","None of these (all equal)"],a:4,ex:"Total 82. Any 2 players reach at most 43 < 44, but ANY 3 players reach at least 60 ≥ 44. So every player is critical in exactly 3 coalitions (each triple containing them): power (1/4, 1/4, 1/4, 1/4). No one has the least power → E."},
+{s:"sx",t:"ps",q:"[#35] Plurality with elimination. Voters: 7 A>B>C>D, 4 B>A>C>D, 8 B>D>A>C, 10 C>A>D>B, 4 D>C>A>B, 5 D>C>B>A. Winner?",o:["A","B","C","D","None of these (tie)"],a:4,ex:"38 voters, majority = 20. Round 1: A 7, B 12, C 10, D 9 → drop A (its 7 go to B). Round 2: B 19, C 10, D 9 → drop D (all 9 go to C). Round 3: B 19, C 19, a TIE with no majority. Answer E. Trap: if you forget the 4 D>C>A>B voters move to C, you'd wrongly get B."},
+{s:"sx",t:"ps",q:"[#36] How many winning coalitions in [8: 7, 3, 1, 1]?",o:["3","5","6","7","None of these"],a:3,ex:"Player A (7) has veto: every winner must include A plus at least 1 more vote. A+B, A+C, A+D, A+B+C, A+B+D, A+C+D, A+B+C+D = 7. (A alone = 7 < 8.)"},
+{s:"sx",t:"mc",q:"[#37] If X wins and all voters who change their preference do so in X's favor, X should still win. Which criterion?",o:["Monotonicity","IIA","Unanimity","Non-dictatorship","None of these"],a:0,ex:"Monotonicity."},
+{s:"sx",t:"mc",q:"[#38] The method where every candidate is matched one-to-one with every other:",o:["Borda count","Plurality","Pairwise comparison","Plurality with elimination","None of these"],a:2,ex:"Pairwise comparisons."},
+{s:"sx",t:"mc",q:"[#39] A player whose desertion turns a winning coalition into a losing one is:",o:["A dummy","A dictator","A player with veto power","A critical player","None of these"],a:3,ex:"Critical (pivotal) player. Veto power means critical in EVERY winning coalition, a stronger condition."},
+{s:"sx",t:"ps",q:"[#40] With 3 players, how many coalitions can be formed?",o:["3","6","8","9","None of these"],a:4,ex:"Module 9 formula: 2³ − 1 = 7 (the empty set isn't a coalition). 7 isn't listed → E. Only if your instructor counts the empty coalition would it be 8 (C); follow the module's 2ᴺ − 1."},
 {s:"m5",t:"mc",q:"Why was the Babylonian numeral for 61 easy to confuse with 3,601?",o:["They used base 10","They had no consistent zero placeholder","They used letters","They wrote right to left"],a:1,ex:"Without a zero, an empty 60s place couldn't be shown, so 1,1 and 1,0,1 looked alike."},
 {s:"m5",t:"mc",q:"Why does base 60 survive in time and angle measurement?",o:["60 is prime","60 has many divisors, so fractions of an hour or circle are whole numbers","It was the Roman base","Computers use it"],a:1,ex:"60 divides evenly by 2, 3, 4, 5, 6, 10, 12, 15, 20, 30."},
 {s:"m5",t:"mc",q:"Which Roman numeral is correctly written for 49?",o:["IL","XLIX","XXXXIX","IXL"],a:1,ex:"40 = XL, 9 = IX. I may only precede V and X."},
@@ -1890,7 +1957,7 @@ const Q=[
 ];
 
 /* ---------- quiz engine ---------- */
-const SEC={exam:"Exam-style",m5:"M5 Numbers",m6:"M6 Shapes",m8:"M8 Arts",vote:"Voting",power:"Weighted voting",appo:"Apportionment",m12:"M12 Issues"};
+const SEC={sx:"2019 Samplex",exam:"Exam-style",m5:"M5 Numbers",m6:"M6 Shapes",m8:"M8 Arts",vote:"Voting",power:"Weighted voting",appo:"Apportionment",m12:"M12 Issues"};
 const FMT={mc:"Multiple choice",id:"Identification",ps:"Problem solving"};
 let st=store.get('m10quiz',{ans:{}});
 let qf={sec:new Set(Object.keys(SEC)),fmt:new Set(Object.keys(FMT)),missed:false,order:Q.map((_,i)=>i),cur:0};
@@ -2152,8 +2219,8 @@ $('cInv').innerHTML=`<p>a has an inverse mod 26 only if gcd(a, 26) = 1. Even num
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const LINK={exam:'#m6-traps',m5:'#m5',m6:'#m6-three',m8:'#m8-deep',vote:'#m9-society',power:'#m9-wv-exam',appo:'#m9-appo',m12:'#m12'};
-const NAME={exam:'Exam-style',m5:'M5 Numbers',m6:'M6 Geometries',m8:'M8 Arts',vote:'Voting',power:'Weighted voting',appo:'Apportionment',m12:'M12 Issues'};
+const LINK={sx:'#sx-guide',exam:'#m6-traps',m5:'#m5',m6:'#m6-three',m8:'#m8-deep',vote:'#m9-society',power:'#m9-wv-exam',appo:'#m9-appo',m12:'#m12'};
+const NAME={sx:'2019 Samplex',exam:'Exam-style',m5:'M5 Numbers',m6:'M6 Geometries',m8:'M8 Arts',vote:'Voting',power:'Weighted voting',appo:'Apportionment',m12:'M12 Issues'};
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
@@ -2161,7 +2228,7 @@ function lev(a,b){const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1
 const okId=(inp,acc)=>{const x=norm(inp);return !!x&&acc.some(a=>{const y=norm(a);return x===y||lev(x,y)<=(y.length<=4?0:y.length<=8?1:2)})};
 function accuracy(){const st=store.get('m10quiz',{ans:{}});const r={};Object.keys(st.ans).forEach(k=>{const q=Q[k];if(!q)return;r[q.s]=r[q.s]||{c:0,n:0};r[q.s].n++;if(st.ans[k].ok)r[q.s].c++});
  (store.get('m10mock',[])).forEach(m=>Object.entries(m.by||{}).forEach(([s,v])=>{r[s]=r[s]||{c:0,n:0};r[s].c+=v.c;r[s].n+=v.n}));return r}
-function pool(f){const idx=Q.map((_,i)=>i);if(f==='exam')return idx.filter(i=>Q[i].s==='exam');if(f==='geo')return idx.filter(i=>Q[i].s==='m6'||(Q[i].s==='exam'&&/geometr|triangle|parallel|playfair|topolog|möbius|mobius|desargues|euclid|congru|elliptic|hyperbolic|poincar|sphere|cup|undefined/i.test(Q[i].q)));
+function pool(f){const idx=Q.map((_,i)=>i);if(f==='exam')return idx.filter(i=>Q[i].s==='exam');if(f==='sx')return idx.filter(i=>Q[i].s==='sx');if(f==='geo')return idx.filter(i=>Q[i].s==='m6'||(Q[i].s==='exam'&&/geometr|triangle|parallel|playfair|topolog|möbius|mobius|desargues|euclid|congru|elliptic|hyperbolic|poincar|sphere|cup|undefined/i.test(Q[i].q)));
  if(f==='soc')return idx.filter(i=>['vote','power','appo'].includes(Q[i].s)||(Q[i].s==='exam'&&/vot|borda|plurality|coalition|banzhaf|condorcet|fairness|arrow|\[\d/i.test(Q[i].q)));
  if(f==='arts')return idx.filter(i=>Q[i].s==='m8'||(Q[i].s==='exam'&&/art|stewart|dance|glide|tessell|manansala|music|retro|inver|transpos|augment|escher|calatrava|war/i.test(Q[i].q)));
  if(f==='weak'){const a=accuracy();const ranked=Object.keys(NAME).map(s=>[s,a[s]&&a[s].n?a[s].c/a[s].n:0.5]).sort((x,y)=>x[1]-y[1]).slice(0,3).map(x=>x[0]);return idx.filter(i=>ranked.includes(Q[i].s))}
