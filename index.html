@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MATH 10 Review — Modules 5–12</title>
+<title>MATH 10 Review — Modules 6–12</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -123,7 +123,7 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding:30px 16px;b
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="bar">
-    <span class="brand">MATH 10 · Modules 5, 6, 8, 9, 12</span>
+    <span class="brand">MATH 10 · Modules 6, 8, 9, 12</span>
     <nav class="tabs" aria-label="Main sections">
       <a href="#learn" data-view="learn">Learn</a>
       <a href="#remember" data-view="remember">Remember</a>
@@ -139,11 +139,11 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding:30px 16px;b
 <!-- ===================================================== LEARN -->
 <section id="learn" class="view" aria-labelledby="learn-h">
 <h1 id="learn-h">Learn</h1>
-<p class="lead">Five modules, one thread: mathematics starts from numbers, patterns and axioms and then shows up wherever people make patterns, make decisions together, and decide who gets to learn. Modules 5 and 6 build the tools; Modules 8, 9 and 12 apply them.</p>
+<p class="lead">Four modules, one thread: mathematics starts from axioms and patterns and then shows up wherever people make patterns, make decisions together, and decide who gets to learn. Module 6 builds the tools; Modules 8, 9 and 12 apply them.</p>
 
 <div class="card">
 <h2 style="margin-top:.2em">The big picture</h2>
-<div class="tablewrap"><table><caption>How the five modules build on each other</caption><thead><tr><th>Module</th><th>Core idea</th><th>Feeds into</th></tr></thead><tbody><tr><td><strong>M5 Numbers &amp; Patterns</strong></td><td>Numeration, number systems, mod arithmetic, Fibonacci, symmetry</td><td>Fibonacci poems, symmetry in dance and weaving (M8); rounding in apportionment (M9)</td></tr><tr><td><strong>M6 Shapes</strong></td><td>Axioms → different geometries; topology</td><td>Transformations in music and dance (M8); Möbius strip (M8)</td></tr><tr><td><strong>M8, M9, M12</strong></td><td>Math in art, society, and education</td><td>See the map below</td></tr></tbody></table></div>
+<div class="tablewrap"><table><caption>How the four modules build on each other</caption><thead><tr><th>Module</th><th>Core idea</th><th>Feeds into</th></tr></thead><tbody><tr><td><strong>M6 Shapes</strong></td><td>Axioms → different geometries; topology</td><td>Transformations in music and dance (M8); Möbius strip (M8)</td></tr><tr><td><strong>M8, M9, M12</strong></td><td>Math in art, society, and education</td><td>See the map below</td></tr></tbody></table></div>
 <div class="svgbox">
 <svg viewBox="0 0 860 380" role="img" aria-labelledby="mapT mapD">
 <title id="mapT">Concept map of Modules 8, 9 and 12</title>
@@ -175,117 +175,10 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding:30px 16px;b
 </div>
 <p>Notice the common move across all three. Module 8 says art follows hidden structure (transformations that keep shape). Module 9 says social decisions follow hidden structure too, and that structure has provable limits: no voting method, and no apportionment method, can be perfect. Module 12 then turns the lens on mathematics itself: if math is a human construct, then culture, money and politics shape who gets to learn and create it.</p>
 <nav class="toc" aria-label="Learn sections">
-<a href="#sx-guide">★ How the final tests you</a><a href="#m5">M5 Numbers</a><a href="#m5-deep">M5 in depth</a><a href="#m6">M6 Geometries</a><a href="#m6-three">Euclidean vs non-Euclidean</a><a href="#m6-traps">M6 exam traps</a><a href="#m8">M8 Arts</a><a href="#m8-deep">Artworks &amp; tessellations</a><a href="#m8-more">M8 in depth</a><a href="#m8-music">Music</a><a href="#m8-dance">Dance</a><a href="#m8-weave">Weaving &amp; architecture</a><a href="#m8-poem">Poems</a>
-<a href="#m9-vote">Voting</a><a href="#m9-society">Voting &amp; society</a><a href="#m9-wv-exam">Power shortcuts</a><a href="#m9-fair">Fairness &amp; Arrow</a><a href="#m9-power">Weighted voting</a><a href="#m9-banzhaf">Banzhaf</a><a href="#m9-appo">Apportionment</a><a href="#m9-div">Divisor methods</a>
+<a href="#sx-guide">★ How the final tests you</a><a href="#m6">M6 Geometries</a><a href="#m6-three">Euclidean vs non-Euclidean</a><a href="#m6-traps">M6 exam traps</a><a href="#m8">M8 Arts</a><a href="#m8-deep">Artworks &amp; tessellations</a><a href="#m8-more">M8 in depth</a><a href="#m8-music">Music</a><a href="#m8-dance">Dance</a><a href="#m8-weave">Weaving &amp; architecture</a><a href="#m8-poem">Poems</a>
+<a href="#m9-vote">Voting</a><a href="#m9-society">Voting &amp; society</a><a href="#m9-wv-exam">Power shortcuts</a><a href="#m9-playbook">★ Voting &amp; Banzhaf playbook</a><a href="#m9-fair">Fairness &amp; Arrow</a><a href="#m9-power">Weighted voting</a><a href="#m9-banzhaf">Banzhaf</a><a href="#m9-appo">Apportionment</a><a href="#m9-div">Divisor methods</a>
 <a href="#m9-appo-deep">Apportionment in depth</a><a href="#m9-deep">Method vs criteria</a><a href="#m9-mistakes">Common mistakes</a><a href="#m12">M12 Issues</a><a href="#m12-deep">M12 in depth</a><a href="#m12-data">PH data</a><a href="#m12-essay">Essay prep</a><a href="#lab">Practice lab →</a>
 </nav>
-</div>
-
-<!-- ======================= M5 NUMBERS ======================= -->
-<h2 id="m5"><span class="pill">Module 5</span><br>Numbers and Patterns</h2>
-<div class="card">
-<h3 style="margin-top:.2em">1. Numeration systems</h3>
-<div class="tablewrap"><table><thead><tr><th>System</th><th>Type</th><th>Key facts</th></tr></thead><tbody>
-<tr><td>Tally marks</td><td>Additive</td><td>Simplest; great for running counts (inventory, volleyball scores); clumsy for large numbers</td></tr>
-<tr><td>Egyptian (c. 3000 BC)</td><td>Additive, base 10</td><td>Hieroglyph per power of 10 (coiled rope = 100, bent finger = 10,000); no place value</td></tr>
-<tr><td>Roman</td><td>Additive / subtractive</td><td>I 1, V 5, X 10, L 50, C 100, D 500, M 1000; used in Europe until the 17th c.; today for monarchs, popes (Elizabeth II), clocks, building years. No zero</td></tr>
-<tr><td>Babylonian</td><td><strong>Positional, base 60</strong> (sexagesimal)</td><td>Only 2 symbols (unit and ten), repeated. Survives in 60 minutes and 360°</td></tr>
-<tr><td>Chinese rod</td><td>Positional, base 10</td><td>Bamboo rods for 1–9 in units, tens, hundreds places</td></tr>
-<tr><td><strong>Hindu-Arabic</strong></td><td>Positional, base 10</td><td>Hindu mathematicians (6th–7th c.), adopted by Arabs around 800 AD; has zero</td></tr></tbody></table></div>
-<p><strong>Why positional systems won:</strong> 10 symbols (plus zero as a placeholder) can write any number, and arithmetic works column by column. Additive systems need ever more symbols and make multiplication painful. Place value: 3,407.25 = 3·10³ + 4·10² + 0·10¹ + 7·10⁰ + 2·10⁻¹ + 5·10⁻². Other bases work the same way: <strong>binary</strong> (0–1), <strong>octal</strong> (0–7), <strong>hexadecimal</strong> (0–9, A–F).</p>
-<div class="note"><b>Module slip:</b> it says octal uses numerals 0 to 8. Base 8 uses the <strong>eight</strong> digits <strong>0 to 7</strong>. (In any base b, digits run from 0 to b − 1.)</div>
-<h3>2. The number system</h3>
-<div class="svgbox"><svg viewBox="0 0 640 250" role="img" aria-labelledby="nsT nsD"><title id="nsT">Nested number sets</title><desc id="nsD">Natural numbers inside whole numbers inside integers inside rationals. Rationals and irrationals together make the reals. Reals are inside the complex numbers, which also contain the imaginary numbers.</desc>
-<rect x="5" y="5" width="630" height="240" rx="16" fill="var(--surface2)" stroke="var(--line)"/><text x="18" y="28" style="font-weight:700">ℂ Complex  a + bi</text><text x="460" y="28" font-size="13">imaginary: bi</text>
-<rect x="20" y="40" width="520" height="195" rx="14" fill="var(--surface)" stroke="var(--blue)" stroke-width="2"/><text x="32" y="60" style="font-weight:700;fill:var(--blue)">ℝ Real</text>
-<rect x="400" y="70" width="130" height="155" rx="12" fill="var(--gold-soft)" stroke="var(--gold)"/><text x="410" y="92" style="font-weight:700" font-size="13">ℚ′ Irrational</text><text x="410" y="114" font-size="13">π, e, √2, φ</text><text x="410" y="136" font-size="12">non-terminating,</text><text x="410" y="152" font-size="12">non-repeating</text>
-<rect x="32" y="70" width="360" height="155" rx="12" fill="var(--accent-soft)" stroke="var(--accent)"/><text x="44" y="90" style="font-weight:700" font-size="13">ℚ Rational a/b (terminating or repeating)</text>
-<rect x="44" y="100" width="300" height="115" rx="10" fill="var(--surface)" stroke="var(--line)"/><text x="54" y="118" font-size="13" style="font-weight:700">ℤ Integers … −2, −1</text>
-<rect x="56" y="128" width="240" height="78" rx="10" fill="var(--surface2)" stroke="var(--line)"/><text x="66" y="146" font-size="13" style="font-weight:700">W Whole: 0</text>
-<rect x="68" y="156" width="180" height="42" rx="8" fill="var(--green-soft)" stroke="var(--green)"/><text x="78" y="182" font-size="13" style="font-weight:700">ℕ Natural 1, 2, 3…</text>
-</svg></div>
-<p><strong>Field axioms of ℝ</strong> (under + and ×): <strong>closure, commutativity, associativity, distributivity, identities (0 and 1), inverses</strong> (−a for every a; a⁻¹ for every a ≠ 0). <strong>Primes</strong> have exactly two factors, 1 and themselves; composites have more; <strong>1 is neither</strong>. Imaginary unit: <strong>i = √−1</strong> (the module's "i = −1" lost the root sign in extraction).</p>
-<h3>3. Modular arithmetic and cryptography</h3>
-<div class="wwy">
-<div class="what"><b class="lab">What it is</b>ℤₙ = {0, 1, …, n − 1}. Add or multiply, then keep the <strong>remainder</strong> after dividing by n. Clock arithmetic is ℤ₁₂: 9 + 5 = 2.</div>
-<div class="how"><b class="lab">How it behaves</b>ℤₙ satisfies every axiom above <strong>except</strong> that some nonzero elements lack a multiplicative inverse. In ℤ₂₆, 3 · 9 = 27 ≡ 1, so 3⁻¹ = 9. But 2 has no inverse: 2x is always even, and an even number never leaves remainder 1 when divided by 26.</div>
-<div class="why"><b class="lab">Why it matters for codes</b><strong>a has an inverse mod n exactly when a and n share no common factor.</strong> In ℤ₂₆ the usable keys are a = 1, 3, 5, 7, 9, 11, 15, 17, 19, 21, 23, 25. If a had no inverse, two letters would encrypt to the same letter and you couldn't decrypt.</div>
-</div>
-<p><strong>Affine cipher (module's scheme):</strong> A = 1, …, Y = 25, Z = 0. Encrypt with <code>y = ax + b (mod 26)</code>. Decrypt with <code>x = a⁻¹(y − b) (mod 26)</code>. Example with a = 3, b = 5: "M" = 13 → 3·13 + 5 = 44 ≡ 18 = "R". To decrypt R: 9·(18 − 5) = 117 ≡ 13 = M ✓. Try it in the Practice lab.</p>
-<h3>4. Patterns</h3>
-<ul><li><strong>Pascal's triangle:</strong> each entry is the sum of the two above. It shows the binomial coefficients, row sums give powers of 2, it has mirror symmetry, and its <strong>shallow diagonals sum to Fibonacci numbers</strong> (1, 1, 2, 3, 5, 8…).</li>
-<li><strong>Fibonacci:</strong> 1, 1, 2, 3, 5, 8, 13… each term is the sum of the previous two. Ratios of consecutive terms (8/5, 13/8, 21/13…) approach the <strong>golden ratio φ ≈ 1.618</strong>. Appears in sunflower spirals, pinecones and leaf arrangements. (Claims about the Parthenon, faces and art are often exaggerated; evidence suggests many are retrofitted.)</li>
-<li><strong>Symmetry:</strong>
- <ul><li><strong>Reflectional</strong>, about an <em>axis of symmetry</em>: a butterfly has 1 axis, a 5-armed starfish has 5, a snowflake has 6.</li>
- <li><strong>Rotational (radial)</strong>: the <em>angle of rotation</em> θ is the smallest turn that maps the figure onto itself; <strong>order = 360°/θ</strong>. A 7-armed starfish has order 7 and θ = 360°/7 ≈ 51.4°.</li>
- <li><strong>Translational</strong>: leaves repeating along a stem, honeycomb.</li></ul></li>
-<li><strong>Frieze patterns:</strong> a strip with a repeating symmetric design. There are exactly <strong>7</strong> one-color frieze types, made from combinations of translation, reflection (vertical or horizontal), 180° rotation and glide reflection. This links straight to Module 8's weaving and Sablay borders.</li></ul>
-<details class="check"><summary>Check yourself</summary><ol><li>Compute 8 · 7 in ℤ₁₀. <em>→ 56 mod 10 = 6.</em></li><li>Does 13 have an inverse mod 26? <em>→ No; 13 and 26 share the factor 13.</em></li><li>Order of rotation if θ = 72°? <em>→ 360/72 = 5.</em></li><li>Which numeration system was base 60? <em>→ Babylonian.</em></li></ol></details>
-</div>
-
-<h3 id="m5-deep">Module 5 in depth</h3>
-<div class="card">
-<h4 style="margin-top:.2em">A. Numeration systems: what problem each one solved</h4>
-<p><strong>Big picture.</strong> A numeral is a symbol; a number is the quantity it names. A <strong>numeration system</strong> is the set of rules for building numerals. Every system answers one question: <em>how do I write big quantities without inventing a new symbol for each one?</em> There are two families of answers.</p>
-<div class="vs"><div><h4>Additive (grouping) systems</h4>Each symbol has a fixed value wherever it sits; you add them up. Tally, Egyptian, Roman. Easy to read for small numbers; long and clumsy for large ones; no zero needed.</div><div><h4>Positional (place-value) systems</h4>A symbol's value depends on its <strong>position</strong>. Babylonian (base 60), Chinese rods (base 10), Hindu-Arabic (base 10). Few symbols, any size, but they need a way to mark an <strong>empty place</strong> (zero).</div></div>
-<h5>Worked: the same number, 1,326, in each system</h5>
-<div class="tablewrap"><table><thead><tr><th>System</th><th>How you build it</th><th>Result</th></tr></thead><tbody>
-<tr><td>Egyptian</td><td>1 lotus flower (1,000) + 3 coiled ropes (100s) + 2 heel bones (10s) + 6 strokes (1s)</td><td>12 symbols total; order doesn't matter</td></tr>
-<tr><td>Roman</td><td>1000 = M, 300 = CCC, 20 = XX, 6 = VI</td><td>MCCCXXVI</td></tr>
-<tr><td>Babylonian (base 60)</td><td>1,326 = 22 × 60 + 6, so digits 22 | 6 (22 = two "tens" wedges + two "ones" wedges)</td><td>22, 6</td></tr>
-<tr><td>Hindu-Arabic</td><td>1×10³ + 3×10² + 2×10¹ + 6×10⁰</td><td>1326</td></tr></tbody></table></div>
-<p><strong>Roman rules you need</strong> (why IV but not IIII on most modern uses): symbols are added left to right from largest to smallest; a smaller symbol <em>before</em> a larger one is subtracted, but only I before V/X, X before L/C, and C before D/M. So 49 = XLIX (40 + 9), not IL. A bar over a numeral multiplies it by 1,000.</p>
-<p><strong>Why the Babylonian system was ambiguous:</strong> it had no true zero for most of its history, and only two wedge symbols. "1, 1" could mean 61 (1×60 + 1) or 3,601 (1×3600 + 0×60 + 1) if a gap was hard to see. Readers had to rely on context. That is precisely why the Hindu-Arabic <strong>zero</strong> as a placeholder was such a breakthrough: 101 and 11 can never be confused.</p>
-<p><strong>Why base 60 survives:</strong> 60 has many divisors (1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60), so halves, thirds, quarters, fifths and sixths of an hour or a circle are all whole numbers. That's why we still have 60 minutes, 60 seconds and 360°.</p>
-<h5>Converting between bases (the method behind it)</h5>
-<p><strong>Base b → decimal:</strong> multiply each digit by its place value (powers of b) and add. 2104₅ = 2·125 + 1·25 + 0·5 + 4 = 279.</p>
-<p><strong>Decimal → base b:</strong> divide by b repeatedly; the remainders, read <strong>bottom to top</strong>, are the digits. 45 → binary: 45÷2 = 22 r1, 22÷2 = 11 r0, 11÷2 = 5 r1, 5÷2 = 2 r1, 2÷2 = 1 r0, 1÷2 = 0 r1 → <strong>101101</strong>.</p>
-<p><strong>Why it works:</strong> each division peels off "how many single units are left over" at the current place, then moves one place to the left. You're literally regrouping objects into bundles of b, bundles of bundles, and so on, exactly like regrouping coins.</p>
-
-<h4>B. The real number system and why its rules matter</h4>
-<p>Each new set of numbers was invented because the previous set couldn't solve some equation:</p>
-<div class="tablewrap"><table><thead><tr><th>Set</th><th>Equation it can't solve</th><th>So we add…</th></tr></thead><tbody>
-<tr><td>Natural ℕ = {1, 2, 3, …}</td><td>x + 5 = 5</td><td>0 → whole numbers W</td></tr>
-<tr><td>Whole W</td><td>x + 5 = 2</td><td>negatives → integers ℤ</td></tr>
-<tr><td>Integers ℤ</td><td>3x = 2</td><td>fractions → rationals ℚ</td></tr>
-<tr><td>Rationals ℚ</td><td>x² = 2</td><td>irrationals → reals ℝ</td></tr>
-<tr><td>Reals ℝ</td><td>x² = −1</td><td>i = √−1 → complex ℂ</td></tr></tbody></table></div>
-<p><strong>Rational vs irrational, visualized:</strong> divide 1 by 7 with long division. There are only 7 possible remainders (0–6), so a remainder must eventually repeat, and from then on the digits repeat: 1/7 = 0.142857142857… Every fraction behaves this way, so every rational has a terminating or repeating decimal. An irrational like √2 or π never falls into a cycle.</p>
-<p><strong>Field axioms</strong> are the rules that make algebra work: closure (adding or multiplying reals gives a real), commutativity (a + b = b + a), associativity, distributivity (a(b + c) = ab + ac), identities (0 and 1), and inverses (−a; and 1/a for a ≠ 0). Every algebra step you've ever done ("move it to the other side") is one of these axioms in disguise. Subtracting 5 from both sides is adding the additive inverse.</p>
-<p><strong>Primes:</strong> exactly two positive factors. 1 is excluded so that every whole number above 1 has a <strong>unique</strong> prime factorization (if 1 were prime, 6 = 2·3 = 1·2·3 = 1·1·2·3…). 2 is the only even prime.</p>
-
-<h4>C. Modular arithmetic: arithmetic on a circle</h4>
-<div class="svgbox"><svg viewBox="0 0 520 240" role="img" aria-labelledby="clkT clkD"><title id="clkT">Clock arithmetic mod 12</title><desc id="clkD">A 12-hour clock face with an arrow starting at 9 and moving 5 hours forward, wrapping past 12 to land on 2. Beside it: 9 + 5 = 14, and 14 divided by 12 leaves remainder 2.</desc>
-<circle cx="120" cy="120" r="100" fill="var(--surface2)" stroke="var(--line)" stroke-width="2"/>
-<g font-size="15" text-anchor="middle" style="font-weight:700"><text x="120" y="38">12 (0)</text><text x="170" y="52">1</text><text x="205" y="85">2</text><text x="218" y="126">3</text><text x="205" y="170">4</text><text x="170" y="203">5</text><text x="120" y="215">6</text><text x="70" y="203">7</text><text x="35" y="170">8</text><text x="22" y="126">9</text><text x="35" y="85">10</text><text x="70" y="52">11</text></g>
-<path d="M45 120 A75 75 0 0 1 180 70" fill="none" stroke="var(--accent)" stroke-width="4"/><path d="M180 70 l-4 12 l12 -6 z" fill="var(--accent)"/>
-<g font-size="15"><text x="270" y="80">Start at 9, move 5 hours:</text><text x="270" y="110" style="font-weight:700">9 + 5 = 14</text><text x="270" y="140">14 = 1 × 12 + <tspan style="font-weight:700;fill:var(--accent)">2</tspan></text><text x="270" y="170" style="font-weight:700">9 + 5 ≡ 2 (mod 12)</text></g></svg></div>
-<p><strong>What it is:</strong> in ℤₙ you only keep remainders after dividing by n. The number line is wrapped into a loop of n positions. <strong>a ≡ b (mod n)</strong> means a and b leave the same remainder, i.e., n divides a − b.</p>
-<p><strong>Where you already use it:</strong> clocks (mod 12 or 24), days of the week (mod 7: 100 days after a Monday is 100 mod 7 = 2 days later, Wednesday), checking ID numbers, and the last digit of a product (mod 10).</p>
-<p><strong>The one axiom that breaks:</strong> in ℤ₂₆, 2 has no inverse. Visualize: multiply 2 by every number 0–25. You get 0, 2, 4, …, 24, 0, 2, … The even numbers only, landing on each twice. You never reach 1. In general, a has an inverse mod n <strong>exactly when a and n share no common factor (gcd = 1)</strong>; then multiplying by a just shuffles the n positions instead of collapsing them.</p>
-<h5>Cryptography, fully worked (y = 5x + 8 mod 26; A = 1, …, Y = 25, Z = 0)</h5>
-<ol><li><strong>Check the key:</strong> gcd(5, 26) = 1 ✓. Find 5⁻¹: 5 × 21 = 105 = 4 × 26 + 1, so 5⁻¹ = 21.</li>
-<li><strong>Encrypt "HI":</strong> H = 8 → 5·8 + 8 = 48 ≡ 22 = V. I = 9 → 5·9 + 8 = 53 ≡ 1 = A. Ciphertext: <strong>VA</strong>.</li>
-<li><strong>Decrypt "VA":</strong> x = 21(y − 8). V = 22 → 21·14 = 294 = 11·26 + 8 → 8 = H ✓. A = 1 → 21·(−7) = −147 ≡ −147 + 6·26 = 9 = I ✓.</li></ol>
-<p><strong>Why the cipher is weak (and why real cryptography is different):</strong> there are only 12 valid values of a × 26 values of b = 312 keys, so a computer, or a patient person, can try them all. And letter frequencies survive (E is still the most common letter). Modern cryptography such as RSA, which protects online banking and e-health records, uses the same modular arithmetic but with numbers hundreds of digits long, so trying every key is impossible.</p>
-
-<h4>D. Patterns: Pascal, Fibonacci and the golden ratio</h4>
-<p><strong>Pascal's triangle</strong> (rows start at row 0): 1 / 1 1 / 1 2 1 / 1 3 3 1 / 1 4 6 4 1 / 1 5 10 10 5 1 …</p>
-<ul><li><strong>Rule:</strong> each entry is the sum of the two above it. <strong>Why:</strong> entry k in row n counts the ways to choose k items from n (C(n,k)). Each choice either includes the last item (choose k−1 from the rest) or doesn't (choose k from the rest). Those are exactly the two entries above.</li>
-<li><strong>Row sums</strong> = 1, 2, 4, 8, 16 = 2ⁿ: every item is either in or out, 2 choices each. (This is also why there are 2ᴺ − 1 coalitions in Banzhaf, minus the empty one.)</li>
-<li><strong>Symmetry:</strong> each row reads the same backward, since choosing k to include = choosing n − k to leave out.</li>
-<li><strong>Shallow diagonals</strong> sum to Fibonacci numbers: 1, 1, 1+1 = 2, 1+2 = 3, 1+3+1 = 5, 1+4+3 = 8.</li></ul>
-<p><strong>Fibonacci and φ:</strong> 1, 1, 2, 3, 5, 8, 13, 21, 34, 55… Ratios: 2/1 = 2, 3/2 = 1.5, 5/3 = 1.667, 8/5 = 1.6, 13/8 = 1.625, 21/13 = 1.615, 34/21 = 1.619… They zig-zag above and below and close in on <strong>φ = (1 + √5)/2 ≈ 1.618</strong>. <strong>Why:</strong> if Fₙ₊₁/Fₙ settles to some r, then Fₙ₊₂ = Fₙ₊₁ + Fₙ gives r = 1 + 1/r, so r² = r + 1, whose positive root is φ.</p>
-<p><strong>In nature (calibrated):</strong> sunflower heads, pinecones and pineapples show spiral counts that are often consecutive Fibonacci numbers (e.g., 34 and 55). The leading explanation is that each new seed grows at a turn of about 137.5° (the "golden angle"), which packs seeds with the least wasted space. Claims that the Parthenon, the Mona Lisa or "perfect faces" use φ are mostly unsupported.</p>
-
-<h4>E. Symmetry and frieze patterns</h4>
-<div class="tablewrap"><table><thead><tr><th>Symmetry</th><th>Test</th><th>Example</th></tr></thead><tbody>
-<tr><td>Reflection (line/bilateral)</td><td>Fold along a line; halves match</td><td>Butterfly (1 axis), human face (approx.), letter A</td></tr>
-<tr><td>Rotation (radial)</td><td>Turn by θ &lt; 360°; looks the same. Order = 360°/θ</td><td>Starfish (order 5, 72°), snowflake (order 6, 60°), letter S (order 2)</td></tr>
-<tr><td>Translation</td><td>Slide; pattern matches</td><td>Leaves along a stem, honeycomb, a fence</td></tr>
-<tr><td>Glide reflection</td><td>Slide + reflect</td><td>Footprints</td></tr></tbody></table></div>
-<p><strong>Frieze patterns</strong> are one-directional strips (borders on sablay, banig, church walls). Every frieze has translation; the 7 types differ by which extra symmetries they add: (1) translation only, (2) glide reflection, (3) vertical reflections, (4) 180° rotations, (5) vertical reflections + glide, (6) horizontal reflection, (7) all of them. <strong>Why only 7:</strong> in a strip, the only motions that keep the strip on itself are those listed, and only 7 combinations are consistent. This links to Module 8: the symmetries of Philippine textiles are frieze and wallpaper patterns.</p>
-<details class="check"><summary>Check yourself</summary><ol><li>Write 2049 in Roman numerals. <em>→ MMXLIX.</em></li><li>Convert 1011₂ to decimal. <em>→ 8 + 2 + 1 = 11.</em></li><li>What is 100 days after a Monday? <em>→ 100 mod 7 = 2 → Wednesday.</em></li><li>Find 7⁻¹ mod 26. <em>→ 15, since 7 × 15 = 105 ≡ 1.</em></li><li>Why must a decimal for 3/11 repeat? <em>→ Only 11 possible remainders, so one repeats.</em></li></ol></details>
 </div>
 
 <!-- ======================= M6 SHAPES (extended) ======================= -->
@@ -378,7 +271,7 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding:30px 16px;b
 <tr><th>Real use</th><td>Construction, surveying, everyday life</td><td>Models of curved space; Escher's <em>Circle Limit</em> woodcuts</td><td>Air and sea navigation (great-circle routes); basis for Einstein's general relativity (Riemannian geometry)</td></tr></tbody></table></div>
 </div>
 
-<div class="ph"><strong>Connects to:</strong> <a href="#m8-deep">Module 8</a> — Escher's <em>Circle Limit</em> tiles the hyperbolic plane (the Poincaré disk below), and the Möbius strip reappears in Bach's crab canon. <a href="#m5">Module 5</a> — the golden ratio and symmetry (reflection, rotation, translation) are the same transformations used here.</div>
+<div class="ph"><strong>Connects to:</strong> <a href="#m8-deep">Module 8</a> — Escher's <em>Circle Limit</em> tiles the hyperbolic plane (the Poincaré disk below), and the Möbius strip reappears in Bach's crab canon.</div>
 <h3 id="m6-why">4. Why each geometry behaves the way it does (visualize it)</h3>
 <div class="card">
 <h4>Elliptic: why the angles add to more than 180°</h4>
@@ -568,7 +461,7 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding:30px 16px;b
 <li>Why is a crab canon called that? <em>→ The theme runs backward in time, like a crab's backward walk.</em></li></ol></details>
 </div>
 
-<div class="ph"><strong>Connects to:</strong> the four symmetries are the same moves as <a href="#m5">Module 5</a>'s symmetry and frieze patterns, and as the music transformations above. Retrogression = reflection, transposition = translation. One vocabulary runs through music, dance, weaving and tiling.</div>
+<div class="ph"><strong>Connects to:</strong> the four symmetries are the same moves as the music transformations above. Retrogression = reflection, transposition = translation. One vocabulary runs through music, dance, weaving and tiling.</div>
 <h3 id="m8-dance">2.0 The math of dance</h3>
 <div class="card">
 <div class="wwy">
@@ -926,7 +819,7 @@ Lower quota = ⌊SQ⌋   Upper quota = ⌈SQ⌉</span>
 <div class="note"><b>Number issues in the module:</b> the Population Paradox table repeats the old quotas; the new ones are about 65.35, 24.27, 10.39 (giving 65, 24, 11, which matches the stated result). In the Alabama example the populations listed don't sum to the stated total, and the new allocation 66, 25, 10 totals <strong>101</strong>, not 100. The conclusion (C drops from 11 to 10) is right.</div>
 </div>
 
-<div class="ph"><strong>Connects to:</strong> <a href="#m5">Module 5</a> number sense: divisor methods differ <em>only in how they round</em> (floor, ceiling, arithmetic mean, geometric mean). And <a href="#m12">Module 12</a>'s critical math education: apportionment decides how many representatives your province gets, which is math as a tool for fair representation.</div>
+<div class="ph"><strong>Connects to:</strong> Number sense: divisor methods differ <em>only in how they round</em> (floor, ceiling, arithmetic mean, geometric mean). And <a href="#m12">Module 12</a>'s critical math education: apportionment decides how many representatives your province gets, which is math as a tool for fair representation.</div>
 <h3 id="m9-div">3.3 Divisor methods and the impossibility theorem</h3>
 <div class="card">
 <p>Instead of SD, find (by trial and error) a <strong>modified divisor MD</strong> so the rounded <strong>modified quotas</strong> (MQ = population ÷ MD) add up exactly to the seat total. No surplus seats. The methods differ only in <strong>how they round</strong>.</p>
@@ -982,6 +875,49 @@ Lower quota = ⌊SQ⌋   Upper quota = ⌈SQ⌉</span>
 <p><strong>Divider–chooser</strong> ("I cut, you choose") for 2 players: player 1 cuts the cake into two pieces <em>they</em> consider equal; player 2 takes the piece they prefer. Why it's fair: the divider gets exactly ½ by their own values no matter which piece is taken, and the chooser gets at least ½ by theirs. Neither needs to know the other's tastes, and no judge is needed (the scheme is <strong>internal</strong> and <strong>decisive</strong>, assuming <strong>rational</strong> players).</p>
 <p><strong>17 camels, decoded:</strong> the will gives ½ + ⅓ + 1/9 = 17/18, so it never gives away the whole herd. With 18 camels, 9 + 6 + 2 = 17 are given and the wise man's camel is left over. Each son gets slightly <em>more</em> than his literal share (9 &gt; 8.5, 6 &gt; 5.67, 2 &gt; 1.89), so everyone is happier: a fair division in the "at least your share" sense.</p>
 <details class="check"><summary>Check yourself</summary><ol><li>Jefferson gives too many seats with your trial MD. Raise or lower it? <em>→ Raise it (bigger divisor, smaller quotas).</em></li><li>Why can't a divisor method produce the Alabama paradox? <em>→ More seats means a smaller divisor, which can only raise every state's modified quota.</em></li><li>In divider–chooser, who is guaranteed exactly half by their own values? <em>→ The divider.</em></li></ol></details>
+</div>
+
+<h3 id="m9-playbook">Problem-solving playbook: voting and Banzhaf</h3>
+<div class="card">
+<p>This is the complete routine for the two problem types the final keeps returning to. Practice them in the Quiz under <strong>Voting problems</strong>, <strong>Methods vs criteria</strong> and <strong>Banzhaf problems</strong>.</p>
+
+<h4>Part 1. Given a preference schedule: "who wins, and what is violated?"</h4>
+<ol>
+<li><strong>Count voters V and set majority = ⌊V/2⌋ + 1.</strong> Example: 38 voters → majority 20.</li>
+<li><strong>Plurality:</strong> add the first row by candidate. Most wins.</li>
+<li><strong>Borda:</strong> N points for 1st down to 1 for last. Check the grand total = V × (1 + 2 + … + N).</li>
+<li><strong>Pairwise:</strong> list all N(N−1)/2 pairs. For each, add the columns where X is above Y; the other side gets V minus that. Winner of a match gets 1 point.</li>
+<li><strong>Elimination:</strong> if someone has ≥ majority of first places, they win. Otherwise drop the lowest, move those ballots to the next surviving name, repeat. A final tie means no winner (the "E" answer).</li>
+<li><strong>Find the two "single-schedule" benchmarks:</strong>
+ <ul><li><strong>Majority candidate</strong>: anyone with ≥ majority of first places.</li><li><strong>Condorcet candidate</strong>: anyone who won all N − 1 of their matchups in step 4.</li></ul></li>
+<li><strong>Name the violations:</strong> any method that didn't elect the majority candidate violates <strong>majority</strong>; any method that didn't elect the Condorcet candidate violates <strong>Condorcet</strong>. If no such candidate exists, that criterion can't be violated in this election.</li>
+</ol>
+<div class="note"><b>Monotonicity and IIA need two elections.</b> You can't detect them from one schedule. You need a "before" and "after": <strong>monotonicity</strong> = voters moved the winner <em>up</em> and the winner lost; <strong>IIA</strong> = losing candidates <em>dropped out</em> (no new voting) and the winner changed.</div>
+
+<h4>Part 2. Methods ↔ criteria (learn this grid cold)</h4>
+<div class="tablewrap"><table><caption>✓ always satisfies · ✗ can violate</caption><thead><tr><th>Method</th><th>Majority</th><th>Condorcet</th><th>Monotonicity</th><th>IIA</th></tr></thead><tbody>
+<tr><td>Plurality</td><td>✓</td><td>✗</td><td>✓</td><td>✗</td></tr>
+<tr><td>Borda count</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td></tr>
+<tr><td>Pairwise comparisons</td><td>✓</td><td>✓</td><td>✓</td><td>✗</td></tr>
+<tr><td>Plurality with elimination</td><td>✓</td><td>✗</td><td>✗</td><td>✗</td></tr></tbody></table></div>
+<p><strong>Read it both ways:</strong></p>
+<div class="vs"><div><h4>Method → what it can break</h4><ul><li>Plurality: Condorcet, IIA</li><li>Borda: majority, Condorcet, IIA</li><li>Pairwise: IIA only</li><li>Elimination: Condorcet, monotonicity, IIA</li></ul></div><div><h4>Criterion → who can break it</h4><ul><li>Majority: <strong>Borda only</strong></li><li>Condorcet: plurality, Borda, elimination (never pairwise)</li><li>Monotonicity: <strong>elimination only</strong></li><li>IIA: <strong>all four</strong></li></ul></div></div>
+<p><strong>Memory hook:</strong> each method has its own "signature" violation from the module's examples. <strong>P</strong>lurality → <strong>C</strong>ondorcet (barangay), <strong>B</strong>orda → <strong>M</strong>ajority (board of trustees), <strong>E</strong>limination → <strong>M</strong>onotonicity (student club), <strong>P</strong>airwise → <strong>I</strong>IA (Example 6). And one chain to remember: <em>a majority candidate is always a Condorcet candidate</em> (more than half the voters rank them above everyone), so any majority violation is automatically a Condorcet violation too.</p>
+
+<h4>Part 3. Banzhaf problems</h4>
+<ol><li><strong>Validate:</strong> total/2 &lt; q ≤ total.</li><li><strong>Spot special players:</strong> dictator (w ≥ q), veto (everyone else combined &lt; q), dummy (never critical).</li><li><strong>List winning coalitions by size;</strong> for big ones, compute total − (players left out).</li><li><strong>Mark critical players:</strong> coalition weight − player's weight &lt; q.</li><li><strong>Index = times critical ÷ total critical.</strong> Check the indices add to 1.</li></ol>
+<h4>"No dictator; P1 has index 1/2. What is P4's index?"</h4>
+<p><strong>Answer: 1/6</strong>, assuming four players and no veto power, which is how this question is meant to be read. <strong>Why:</strong> Tolle's theorem says a 4-player system with no veto power can only produce five distributions:</p>
+<div class="tablewrap"><table><thead><tr><th>Distribution</th><th>Example system</th><th>Picture</th></tr></thead><tbody>
+<tr><td>(1/4, 1/4, 1/4, 1/4)</td><td>[3: 1,1,1,1] or [44: 22,21,20,19]</td><td>Everyone interchangeable</td></tr>
+<tr><td>(5/12, 1/4, 1/4, 1/12)</td><td>[12: 8,6,5,3]</td><td>One leader, two middles, one weak</td></tr>
+<tr><td><strong>(1/2, 1/6, 1/6, 1/6)</strong></td><td>[3: 2,1,1,1]: a chair who breaks ties</td><td>One strong, three equal</td></tr>
+<tr><td>(1/3, 1/3, 1/6, 1/6)</td><td>[4: 2,2,1,1]</td><td>Two strong, two weak</td></tr>
+<tr><td>(1/3, 1/3, 1/3, 0)</td><td>[51: 26,26,26,22]</td><td>Three equal plus a dummy</td></tr></tbody></table></div>
+<p>Only one row starts with 1/2, so P2 = P3 = P4 = 1/6. Visualize it as the 4-member committee where the chair (P1) breaks 2–2 ties: the chair is critical in 6 of the 12 critical instances.</p>
+<p><strong>Calibrated caveat:</strong> if P1 is allowed <em>veto</em> power, other answers exist. [5: 3, 2, 1, 1] gives (1/2, 3/10, 1/10, 1/10), and [6: 3, 3, 1, 1] gives (1/2, 1/2, 0, 0). If the question says only "no dictator," state the no-veto assumption in your answer.</p>
+<h4>Other one-line shortcuts</h4>
+<ul><li>3 players, no veto, no dictator → (1/3, 1/3, 1/3).</li><li>3 players, one veto player → (3/5, 1/5, 1/5).</li><li>Quota = total weight → everyone 1/N.</li><li>Dictator → (1, 0, 0, …).</li><li>N players → 2ᴺ − 1 coalitions.</li></ul>
 </div>
 
 <h3 id="m9-deep">Going deeper: which method fails which test, and why</h3>
@@ -1066,7 +1002,7 @@ Lower quota = ⌊SQ⌋   Upper quota = ⌈SQ⌉</span>
 <div class="wwy">
 <div class="what"><b class="lab">What it is</b>The study of mathematical ideas as they live inside cultures: counting systems, measuring, designing, locating, playing, explaining (Bishop's six universal "mathematical activities"). Coined and developed by <strong>Ubiratan D'Ambrosio</strong> (Brazil).</div>
 <div class="how"><b class="lab">How it works</b>Researchers study practices (weaving, house-building, games, navigation, farming calendars) and uncover the mathematical ideas inside them, e.g., symmetry groups in Ifugao textiles, geometric construction in Mozambican sand drawings (<em>sona</em>, studied by Gerdes), tally and calendar systems.</div>
-<div class="why"><b class="lab">Why it challenges standard math education</b>The usual story says mathematics was born in Greece and perfected in Europe. Joseph's <em>Crest of the Peacock</em> shows Indian, Arab, Chinese, Egyptian, Babylonian and Mayan contributions (place value and zero are Indian, which is Module 5's Hindu-Arabic numerals). If students are taught that "real" math is foreign, students from other cultures are positioned as outsiders.</div>
+<div class="why"><b class="lab">Why it challenges standard math education</b>The usual story says mathematics was born in Greece and perfected in Europe. Joseph's <em>Crest of the Peacock</em> shows Indian, Arab, Chinese, Egyptian, Babylonian and Mayan contributions (place value and zero are Indian; our numerals are Hindu-Arabic). If students are taught that "real" math is foreign, students from other cultures are positioned as outsiders.</div>
 </div>
 <p><strong>Bishop's critique (1990):</strong> colonial schooling exported European mathematics as <em>the</em> mathematics, along with its values (rationalism, objectivism, control). Calling it "the secret weapon of cultural imperialism" means it shaped how colonized people thought about knowledge, and about whose knowledge was valid.</p>
 <p><strong>The three workshop propositions, with the strongest arguments on each side:</strong></p>
@@ -1164,10 +1100,8 @@ Lower quota = ⌊SQ⌋   Upper quota = ⌈SQ⌉</span>
 <h1 id="rem-h">Remember</h1>
 <p class="lead">Mnemonics, visuals, "don't mix up" pairs, flashcards and a one-page cheat sheet.</p>
 <h2>Mnemonics</h2>
-<h3 style="margin-top:.2em">Foundations: Modules 5 and 6</h3>
+<h3 style="margin-top:.2em">Foundations: Module 6</h3>
 <div class="grid">
-<div class="card mn"><div class="big">TERBCH</div><p>Numeration systems: <strong>T</strong>ally, <strong>E</strong>gyptian (additive), <strong>R</strong>oman (additive), <strong>B</strong>abylonian (base 60, positional), <strong>C</strong>hinese rods (positional), <strong>H</strong>indu-Arabic (positional + zero). <em>"Tito Eats Rice; Bea Cooks Halo-halo."</em></p></div>
-<div class="card mn"><div class="big">gcd(a, 26) = 1</div><p>Cipher keys: odd and not 13.</p></div>
 <div class="card mn"><div class="big">1 · many · none</div><p>Parallels through P: <strong>E</strong>uclidean 1, <strong>H</strong>yperbolic many, <strong>E</strong>lliptic none. Angle sums: = / &lt; / &gt; 180°. <em>"Hyper is Hungry (less), Elliptic is Enlarged (more)."</em></p></div>
 <div class="card mn"><div class="big">Saddle shrinks, Sphere swells</div><p>On a saddle (hyperbolic) triangles pinch inward → &lt; 180°. On a sphere (elliptic) they bulge outward → &gt; 180°. The flat plane is exactly 180°.</p></div>
 <div class="card mn"><div class="big">Playfair = Parallel (twin, not enemy)</div><p>Playfair's axiom <strong>restates</strong> the 5th postulate. The <em>negations</em> are hyperbolic (more) and elliptic (none).</p></div>
@@ -1179,7 +1113,6 @@ Lower quota = ⌊SQ⌋   Upper quota = ⌈SQ⌉</span>
 <div class="vs"><div><h4>Hyperbolic</h4>∞ parallels, &lt; 180°, saddle / Poincaré disk, Lobachevsky and Bolyai.</div><div><h4>Elliptic</h4>0 parallels, &gt; 180°, sphere / great circles, Riemann.</div></div>
 <div class="vs"><div><h4>Congruent ⇒ similar</h4>True in <strong>every</strong> geometry.</div><div><h4>Similar ⇒ congruent</h4>True <strong>only</strong> in hyperbolic and elliptic.</div></div>
 <div class="vs"><div><h4>Congruent</h4>Same shape <strong>and</strong> size (SSS, SAS, ASA).</div><div><h4>Similar</h4>Same shape (equal angles); size may differ.</div></div>
-<div class="vs"><div><h4>Additive system</h4>Symbols add up (Egyptian, Roman, tally); no place value.</div><div><h4>Positional system</h4>Place gives value (Babylonian, Chinese rods, Hindu-Arabic).</div></div>
 <div class="vs"><div><h4>Tessellation</h4>Covers a surface with no gaps or overlaps.</div><div><h4>Fractal</h4>Self-similar at every scale.</div></div>
 <div class="vs"><div><h4>Glide</h4>Slide + <strong>reflection</strong> (footprints).</div><div><h4>Rotation</h4>Turn about a point. Glide does NOT include rotation.</div></div>
 <div class="vs"><div><h4>Unanimity system</h4>q = total weight → everyone 1/N ([4: 1,1,1,1] = [10: 4,3,2,1]).</div><div><h4>Veto in a 3-player system</h4>Others combined &lt; q → (3/5, 1/5, 1/5).</div></div>
@@ -1263,7 +1196,7 @@ Lower quota = ⌊SQ⌋   Upper quota = ⌈SQ⌉</span>
 <div class="card fc-wrap">
 <p id="fcCount" aria-live="polite" class="mono"></p>
 <div class="row" role="group" aria-label="Deck"><label for="fcDeck">Deck:</label>
-<select id="fcDeck" class="btn"><option value="all">All</option><option value="m5">M5 Numbers</option><option value="m6">M6 Shapes</option><option value="m8">M8 Arts</option><option value="vote">Voting</option><option value="power">Weighted voting</option><option value="appo">Apportionment</option><option value="m12">M12 Issues</option></select>
+<select id="fcDeck" class="btn"><option value="all">All</option><option value="m6">M6 Shapes</option><option value="m8">M8 Arts</option><option value="vote">Voting</option><option value="power">Weighted voting</option><option value="appo">Apportionment</option><option value="m12">M12 Issues</option></select>
 <button class="btn" id="fcShuffle" type="button">Shuffle</button>
 <button class="btn" id="fcReview" type="button" aria-pressed="false">Review pile only</button></div>
 <button class="flash" id="flash" type="button" aria-pressed="false" aria-label="Flashcard. Press to flip.">
@@ -1285,23 +1218,8 @@ Lower quota = ⌊SQ⌋   Upper quota = ⌈SQ⌉</span>
 <!-- ===================================================== PRACTICE LAB -->
 <section id="lab" class="view" aria-labelledby="lab-h">
 <h1 id="lab-h">Practice lab</h1>
-<p class="lead">This is where the computations from Modules 5 and 9 become second nature. Each tool shows every step, the way you'd write it on an exam. Use <strong>Random problem</strong> to make a new one, try it on paper first, then reveal the solution.</p>
-<nav class="toc" aria-label="Lab tools"><a href="#lab-base">Bases</a><a href="#lab-cipher">Cipher</a><a href="#lab-vote">Voting calculator</a><a href="#lab-power">Banzhaf calculator</a><a href="#lab-appo">Apportionment calculator</a><a href="#lab-music">Music transformations</a><a href="#lab-poem">Poem checker</a><a href="#lab-strategy">Exam strategy</a></nav>
-
-<div class="card" id="lab-base">
-<h2 style="margin-top:.2em">Numeration and bases</h2>
-<div class="row"><label for="bNum" style="font-weight:600">Decimal number</label><input type="text" id="bNum" value="2026" inputmode="numeric" style="width:140px"><button class="btn primary" type="button" id="bGo">Convert</button></div>
-<div id="bOut" aria-live="polite"></div>
-</div>
-
-<div class="card" id="lab-cipher">
-<h2 style="margin-top:.2em">Modular arithmetic and the affine cipher</h2>
-<p>The module's scheme: A = 1 … Y = 25, Z = 0; encrypt y = ax + b (mod 26). <strong>a</strong> must have an inverse mod 26.</p>
-<div class="row"><label for="cA">a</label><select id="cA" class="btn"></select><label for="cB">b</label><input type="text" id="cB" value="5" style="width:70px" inputmode="numeric"><label for="cMsg">Message</label><input type="text" id="cMsg" value="UP MANILA"></div>
-<div class="row" style="margin-top:8px"><button class="btn primary" type="button" id="cEnc">Encrypt</button><button class="btn" type="button" id="cDec">Decrypt</button></div>
-<div id="cOut" aria-live="polite"></div>
-<details class="check"><summary>Why only these values of a? (inverse table mod 26)</summary><div id="cInv"></div></details>
-</div>
+<p class="lead">This is where the computations from Module 9 become second nature. Each tool shows every step, the way you'd write it on an exam. Use <strong>Random problem</strong> to make a new one, try it on paper first, then reveal the solution.</p>
+<nav class="toc" aria-label="Lab tools"><a href="#lab-vote">Voting calculator</a><a href="#lab-power">Banzhaf calculator</a><a href="#lab-appo">Apportionment calculator</a><a href="#lab-music">Music transformations</a><a href="#lab-poem">Poem checker</a><a href="#lab-strategy">Exam strategy</a></nav>
 
 <div class="card" id="lab-vote">
 <h2 style="margin-top:.2em">Voting calculator</h2>
@@ -1420,7 +1338,7 @@ Symmetry we wear</textarea>
 <div id="live" class="sr" aria-live="polite"></div>
 </section>
 </main>
-<footer>Based on UP MATH 10 Modules 5, 6, 8, 9 (July 2018) and 12 (Sept 2018). Study aid; check against your instructor's materials.</footer>
+<footer>Based on UP MATH 10 Modules 6, 8, 9 (July 2018) and 12 (Sept 2018). Study aid; check against your instructor's materials.</footer>
 
 <script>
 "use strict";
@@ -1466,21 +1384,6 @@ const CARDS=[
 ["power","3 players, top player has veto","(3/5, 1/5, 1/5)"],
 ["power","3 players, no veto, no dictator","(1/3, 1/3, 1/3)"],
 ["power","Winning coalitions of [30: 15, 11, 10, 7, 4]","10"],
-["m5","Additive vs positional numeration","Symbols sum (Egyptian, Roman) vs place value (Babylonian, Hindu-Arabic)"],
-["m5","Babylonian system","Base 60 (sexagesimal), positional, two symbols"],
-["m5","Hindu-Arabic numerals","Hindu origin 6th–7th c., spread by Arabs about 800 AD; base 10 with zero"],
-["m5","Roman numerals","I 1, V 5, X 10, L 50, C 100, D 500, M 1000"],
-["m5","Rational number","a/b with integers a, b, b ≠ 0; terminating or repeating decimal"],
-["m5","Irrational number","Non-terminating, non-repeating decimal (π, e, √2)"],
-["m5","Field axioms of ℝ","Closure, commutativity, associativity, distributivity, identities, inverses"],
-["m5","Prime number","Exactly two factors: 1 and itself (1 is neither prime nor composite)"],
-["m5","ℤₙ","{0,…,n−1} with + and × taken mod n"],
-["m5","Inverse exists mod n when…","gcd(a, n) = 1"],
-["m5","Affine cipher","Encrypt y = ax + b; decrypt x = a⁻¹(y − b), mod 26"],
-["m5","Fibonacci in Pascal's triangle","Sums of shallow diagonals"],
-["m5","Golden ratio","≈ 1.618 (or 0.618 in Module 6's convention); limit of Fibonacci ratios"],
-["m5","Order of rotation","360° ÷ smallest angle of rotation"],
-["m5","Frieze patterns","Strip patterns; exactly 7 one-color types"],
 ["m6","Geometry etymology","geo = earth, metron = measure"],
 ["m6","Undefined terms","Point, line, plane"],
 ["m6","Euclid's 5th postulate (Playfair)","Through P not on l, exactly one parallel to l"],
@@ -1599,6 +1502,129 @@ function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random
 /* ---------- quiz data ---------- */
 // s: section, t: mc|id|ps, q, o, a (index) | acc (accepted), ex
 const Q=[
+{s:"vprob",t:"ps",q:"[Election 1] 5 voters B>A>C>D; 6 voters B>A>D>C; 10 voters C>A>D>B. Who wins by PLURALITY?",o:["A", "B", "C", "D"],a:1,ex:"First-place counts: A 0, B 11, C 10, D 0."},
+{s:"vprob",t:"ps",q:"[Election 1] 5 voters B>A>C>D; 6 voters B>A>D>C; 10 voters C>A>D>B. Who wins by the BORDA COUNT (1st = 4 pts)?",o:["A", "B", "C", "D"],a:0,ex:"Totals: A 63, B 54, C 56, D 37. Check: sum = 21×10 = 210."},
+{s:"vprob",t:"ps",q:"[Election 1] 5 voters B>A>C>D; 6 voters B>A>D>C; 10 voters C>A>D>B. Who wins by PAIRWISE COMPARISONS?",o:["A", "B", "C", "D"],a:1,ex:"Points: A 2, B 3, C 1, D 0 (6 matchups)."},
+{s:"vprob",t:"ps",q:"[Election 1] 5 voters B>A>C>D; 6 voters B>A>D>C; 10 voters C>A>D>B. Who wins by PLURALITY WITH ELIMINATION?",o:["A", "B", "C", "D"],a:1,ex:"Majority = 11. Rounds: (A 0, B 11, C 10, D 0)."},
+{s:"vprob",t:"ps",q:"[Election 1] 5 voters B>A>C>D; 6 voters B>A>D>C; 10 voters C>A>D>B. B beats every other candidate head-to-head. Which methods VIOLATE the Condorcet criterion in this election?",o:["Borda only", "Plurality only", "None of them", "Plurality and Elimination"],a:0,ex:"B is the Condorcet candidate. Winners: Plurality B, Borda A, Pairwise B, Elimination B. Any method not electing B violates Condorcet here."},
+{s:"vprob",t:"ps",q:"[Election 1] 5 voters B>A>C>D; 6 voters B>A>D>C; 10 voters C>A>D>B. Does any method violate the MAJORITY criterion here?",o:["No", "Yes: Borda"],a:1,ex:"B has 11 of 21 first places (a majority). Borda did not elect B."},
+{s:"vprob",t:"ps",q:"[Election 2] 8 voters A>C>B; 6 voters B>C>A; 12 voters C>B>A; 10 voters A>B>C; 5 voters B>A>C. Who wins by PLURALITY?",o:["A", "B", "C"],a:0,ex:"First-place counts: A 18, B 11, C 12."},
+{s:"vprob",t:"ps",q:"[Election 2] 8 voters A>C>B; 6 voters B>C>A; 12 voters C>B>A; 10 voters A>B>C; 5 voters B>A>C. Who wins by the BORDA COUNT (1st = 3 pts)?",o:["A", "B", "C"],a:1,ex:"Totals: A 82, B 85, C 79. Check: sum = 41×6 = 246."},
+{s:"vprob",t:"ps",q:"[Election 2] 8 voters A>C>B; 6 voters B>C>A; 12 voters C>B>A; 10 voters A>B>C; 5 voters B>A>C. Who wins by PAIRWISE COMPARISONS?",o:["A", "B", "C"],a:1,ex:"Points: A 1, B 2, C 0 (3 matchups)."},
+{s:"vprob",t:"ps",q:"[Election 2] 8 voters A>C>B; 6 voters B>C>A; 12 voters C>B>A; 10 voters A>B>C; 5 voters B>A>C. Who wins by PLURALITY WITH ELIMINATION?",o:["A", "B", "C"],a:0,ex:"Majority = 21. Rounds: (A 18, B 11, C 12) → (A 23, C 18)."},
+{s:"vprob",t:"ps",q:"[Election 2] 8 voters A>C>B; 6 voters B>C>A; 12 voters C>B>A; 10 voters A>B>C; 5 voters B>A>C. B beats every other candidate head-to-head. Which methods VIOLATE the Condorcet criterion in this election?",o:["Pairwise only", "Plurality and Elimination", "Borda and Elimination", "Plurality only"],a:1,ex:"B is the Condorcet candidate. Winners: Plurality A, Borda B, Pairwise B, Elimination A. Any method not electing B violates Condorcet here."},
+{s:"vprob",t:"ps",q:"[Election 2] 8 voters A>C>B; 6 voters B>C>A; 12 voters C>B>A; 10 voters A>B>C; 5 voters B>A>C. Can the MAJORITY criterion be violated in this election?",o:["Yes", "No — no candidate has a majority of 1st-place votes"],a:1,ex:"Majority = 21; first places: A 18, B 11, C 12. Nobody qualifies, so the criterion doesn't apply."},
+{s:"vprob",t:"ps",q:"[Election 3] 6 voters C>A>B; 10 voters A>C>B; 7 voters B>C>A; 2 voters A>B>C. Who wins by PLURALITY?",o:["A", "B", "C"],a:0,ex:"First-place counts: A 12, B 7, C 6."},
+{s:"vprob",t:"ps",q:"[Election 3] 6 voters C>A>B; 10 voters A>C>B; 7 voters B>C>A; 2 voters A>B>C. Who wins by the BORDA COUNT (1st = 3 pts)?",o:["A", "B", "C"],a:0,ex:"Totals: A 55, B 41, C 54. Check: sum = 25×6 = 150."},
+{s:"vprob",t:"ps",q:"[Election 3] 6 voters C>A>B; 10 voters A>C>B; 7 voters B>C>A; 2 voters A>B>C. Who wins by PAIRWISE COMPARISONS?",o:["A", "B", "C"],a:2,ex:"Points: A 1, B 0, C 2 (3 matchups)."},
+{s:"vprob",t:"ps",q:"[Election 3] 6 voters C>A>B; 10 voters A>C>B; 7 voters B>C>A; 2 voters A>B>C. Who wins by PLURALITY WITH ELIMINATION?",o:["A", "B", "C"],a:0,ex:"Majority = 13. Rounds: (A 12, B 7, C 6) → (A 18, B 7)."},
+{s:"vprob",t:"ps",q:"[Election 3] 6 voters C>A>B; 10 voters A>C>B; 7 voters B>C>A; 2 voters A>B>C. C beats every other candidate head-to-head. Which methods VIOLATE the Condorcet criterion in this election?",o:["Plurality and Borda", "Plurality and Borda and Elimination", "Borda only", "Pairwise only"],a:1,ex:"C is the Condorcet candidate. Winners: Plurality A, Borda A, Pairwise C, Elimination A. Any method not electing C violates Condorcet here."},
+{s:"vprob",t:"ps",q:"[Election 3] 6 voters C>A>B; 10 voters A>C>B; 7 voters B>C>A; 2 voters A>B>C. Can the MAJORITY criterion be violated in this election?",o:["Yes", "No — no candidate has a majority of 1st-place votes"],a:1,ex:"Majority = 13; first places: A 12, B 7, C 6. Nobody qualifies, so the criterion doesn't apply."},
+{s:"vprob",t:"ps",q:"[Election 4] 13 voters B>C>A; 7 voters A>C>B; 7 voters A>B>C. Who wins by PLURALITY?",o:["A", "B", "C"],a:0,ex:"First-place counts: A 14, B 13, C 0."},
+{s:"vprob",t:"ps",q:"[Election 4] 13 voters B>C>A; 7 voters A>C>B; 7 voters A>B>C. Who wins by the BORDA COUNT (1st = 3 pts)?",o:["A", "B", "C"],a:1,ex:"Totals: A 55, B 60, C 47. Check: sum = 27×6 = 162."},
+{s:"vprob",t:"ps",q:"[Election 4] 13 voters B>C>A; 7 voters A>C>B; 7 voters A>B>C. Who wins by PAIRWISE COMPARISONS?",o:["A", "B", "C"],a:0,ex:"Points: A 2, B 1, C 0 (3 matchups)."},
+{s:"vprob",t:"ps",q:"[Election 4] 13 voters B>C>A; 7 voters A>C>B; 7 voters A>B>C. Who wins by PLURALITY WITH ELIMINATION?",o:["A", "B", "C"],a:0,ex:"Majority = 14. Rounds: (A 14, B 13, C 0)."},
+{s:"vprob",t:"ps",q:"[Election 4] 13 voters B>C>A; 7 voters A>C>B; 7 voters A>B>C. A beats every other candidate head-to-head. Which methods VIOLATE the Condorcet criterion in this election?",o:["Plurality and Borda", "Pairwise only", "Plurality and Elimination", "Borda only"],a:3,ex:"A is the Condorcet candidate. Winners: Plurality A, Borda B, Pairwise A, Elimination A. Any method not electing A violates Condorcet here."},
+{s:"vprob",t:"ps",q:"[Election 4] 13 voters B>C>A; 7 voters A>C>B; 7 voters A>B>C. Does any method violate the MAJORITY criterion here?",o:["No", "Yes: Borda"],a:1,ex:"A has 14 of 27 first places (a majority). Borda did not elect A."},
+{s:"vprob",t:"ps",q:"[Election 5] 7 voters A>C>B; 11 voters B>C>A; 2 voters B>A>C; 12 voters C>A>B. Who wins by PLURALITY?",o:["A", "B", "C"],a:1,ex:"First-place counts: A 7, B 13, C 12."},
+{s:"vprob",t:"ps",q:"[Election 5] 7 voters A>C>B; 11 voters B>C>A; 2 voters B>A>C; 12 voters C>A>B. Who wins by the BORDA COUNT (1st = 3 pts)?",o:["A", "B", "C"],a:2,ex:"Totals: A 60, B 58, C 74. Check: sum = 32×6 = 192."},
+{s:"vprob",t:"ps",q:"[Election 5] 7 voters A>C>B; 11 voters B>C>A; 2 voters B>A>C; 12 voters C>A>B. Who wins by PAIRWISE COMPARISONS?",o:["A", "B", "C"],a:2,ex:"Points: A 1, B 0, C 2 (3 matchups)."},
+{s:"vprob",t:"ps",q:"[Election 5] 7 voters A>C>B; 11 voters B>C>A; 2 voters B>A>C; 12 voters C>A>B. Who wins by PLURALITY WITH ELIMINATION?",o:["A", "B", "C"],a:2,ex:"Majority = 17. Rounds: (A 7, B 13, C 12) → (B 13, C 19)."},
+{s:"vprob",t:"ps",q:"[Election 5] 7 voters A>C>B; 11 voters B>C>A; 2 voters B>A>C; 12 voters C>A>B. C beats every other candidate head-to-head. Which methods VIOLATE the Condorcet criterion in this election?",o:["Plurality and Borda", "None of them", "Plurality only", "All four"],a:2,ex:"C is the Condorcet candidate. Winners: Plurality B, Borda C, Pairwise C, Elimination C. Any method not electing C violates Condorcet here."},
+{s:"vprob",t:"ps",q:"[Election 5] 7 voters A>C>B; 11 voters B>C>A; 2 voters B>A>C; 12 voters C>A>B. Can the MAJORITY criterion be violated in this election?",o:["Yes", "No — no candidate has a majority of 1st-place votes"],a:1,ex:"Majority = 17; first places: A 7, B 13, C 12. Nobody qualifies, so the criterion doesn't apply."},
+{s:"vprob",t:"ps",q:"[Election 6] 10 voters B>C>A; 2 voters B>A>C; 5 voters C>B>A; 8 voters A>C>B. Who wins by PLURALITY?",o:["A", "B", "C"],a:1,ex:"First-place counts: A 8, B 12, C 5."},
+{s:"vprob",t:"ps",q:"[Election 6] 10 voters B>C>A; 2 voters B>A>C; 5 voters C>B>A; 8 voters A>C>B. Who wins by the BORDA COUNT (1st = 3 pts)?",o:["A", "B", "C"],a:1,ex:"Totals: A 43, B 54, C 53. Check: sum = 25×6 = 150."},
+{s:"vprob",t:"ps",q:"[Election 6] 10 voters B>C>A; 2 voters B>A>C; 5 voters C>B>A; 8 voters A>C>B. Who wins by PAIRWISE COMPARISONS?",o:["A", "B", "C"],a:2,ex:"Points: A 0, B 1, C 2 (3 matchups)."},
+{s:"vprob",t:"ps",q:"[Election 6] 10 voters B>C>A; 2 voters B>A>C; 5 voters C>B>A; 8 voters A>C>B. Who wins by PLURALITY WITH ELIMINATION?",o:["A", "B", "C"],a:1,ex:"Majority = 13. Rounds: (A 8, B 12, C 5) → (A 8, B 17)."},
+{s:"vprob",t:"ps",q:"[Election 6] 10 voters B>C>A; 2 voters B>A>C; 5 voters C>B>A; 8 voters A>C>B. C beats every other candidate head-to-head. Which methods VIOLATE the Condorcet criterion in this election?",o:["Plurality and Elimination", "All four", "Borda only", "Plurality and Borda and Elimination"],a:3,ex:"C is the Condorcet candidate. Winners: Plurality B, Borda B, Pairwise C, Elimination B. Any method not electing C violates Condorcet here."},
+{s:"vprob",t:"ps",q:"[Election 6] 10 voters B>C>A; 2 voters B>A>C; 5 voters C>B>A; 8 voters A>C>B. Can the MAJORITY criterion be violated in this election?",o:["Yes", "No — no candidate has a majority of 1st-place votes"],a:1,ex:"Majority = 13; first places: A 8, B 12, C 5. Nobody qualifies, so the criterion doesn't apply."},
+{s:"vprob",t:"ps",q:"[Election 7] 3 voters A>B>C>D; 6 voters D>A>C>B; 7 voters B>C>A>D; 12 voters C>D>A>B; 12 voters D>C>B>A. Who wins by PLURALITY?",o:["A", "B", "C", "D"],a:3,ex:"First-place counts: A 3, B 7, C 12, D 18."},
+{s:"vprob",t:"ps",q:"[Election 7] 3 voters A>B>C>D; 6 voters D>A>C>B; 7 voters B>C>A>D; 12 voters C>D>A>B; 12 voters D>C>B>A. Who wins by the BORDA COUNT (1st = 4 pts)?",o:["A", "B", "C", "D"],a:2,ex:"Totals: A 80, B 79, C 123, D 118. Check: sum = 40×10 = 400."},
+{s:"vprob",t:"ps",q:"[Election 7] 3 voters A>B>C>D; 6 voters D>A>C>B; 7 voters B>C>A>D; 12 voters C>D>A>B; 12 voters D>C>B>A. Who wins by PAIRWISE COMPARISONS?",o:["A", "B", "C", "D"],a:2,ex:"Points: A 1, B 0, C 3, D 2 (6 matchups)."},
+{s:"vprob",t:"ps",q:"[Election 7] 3 voters A>B>C>D; 6 voters D>A>C>B; 7 voters B>C>A>D; 12 voters C>D>A>B; 12 voters D>C>B>A. Who wins by PLURALITY WITH ELIMINATION?",o:["A", "B", "C", "D"],a:2,ex:"Majority = 21. Rounds: (A 3, B 7, C 12, D 18) → (B 10, C 12, D 18) → (C 22, D 18)."},
+{s:"vprob",t:"ps",q:"[Election 7] 3 voters A>B>C>D; 6 voters D>A>C>B; 7 voters B>C>A>D; 12 voters C>D>A>B; 12 voters D>C>B>A. C beats every other candidate head-to-head. Which methods VIOLATE the Condorcet criterion in this election?",o:["Borda and Elimination", "Plurality and Elimination", "Plurality only", "Borda only"],a:2,ex:"C is the Condorcet candidate. Winners: Plurality D, Borda C, Pairwise C, Elimination C. Any method not electing C violates Condorcet here."},
+{s:"vprob",t:"ps",q:"[Election 7] 3 voters A>B>C>D; 6 voters D>A>C>B; 7 voters B>C>A>D; 12 voters C>D>A>B; 12 voters D>C>B>A. Can the MAJORITY criterion be violated in this election?",o:["Yes", "No — no candidate has a majority of 1st-place votes"],a:1,ex:"Majority = 21; first places: A 3, B 7, C 12, D 18. Nobody qualifies, so the criterion doesn't apply."},
+{s:"vprob",t:"ps",q:"[Election 8] 12 voters B>A>C; 10 voters C>B>A; 8 voters C>A>B; 11 voters A>B>C. Who wins by PLURALITY?",o:["A", "B", "C"],a:2,ex:"First-place counts: A 11, B 12, C 18."},
+{s:"vprob",t:"ps",q:"[Election 8] 12 voters B>A>C; 10 voters C>B>A; 8 voters C>A>B; 11 voters A>B>C. Who wins by the BORDA COUNT (1st = 3 pts)?",o:["A", "B", "C"],a:1,ex:"Totals: A 83, B 86, C 77. Check: sum = 41×6 = 246."},
+{s:"vprob",t:"ps",q:"[Election 8] 12 voters B>A>C; 10 voters C>B>A; 8 voters C>A>B; 11 voters A>B>C. Who wins by PAIRWISE COMPARISONS?",o:["A", "B", "C"],a:1,ex:"Points: A 1, B 2, C 0 (3 matchups)."},
+{s:"vprob",t:"ps",q:"[Election 8] 12 voters B>A>C; 10 voters C>B>A; 8 voters C>A>B; 11 voters A>B>C. Who wins by PLURALITY WITH ELIMINATION?",o:["A", "B", "C"],a:1,ex:"Majority = 21. Rounds: (A 11, B 12, C 18) → (B 23, C 18)."},
+{s:"vprob",t:"ps",q:"[Election 8] 12 voters B>A>C; 10 voters C>B>A; 8 voters C>A>B; 11 voters A>B>C. B beats every other candidate head-to-head. Which methods VIOLATE the Condorcet criterion in this election?",o:["Pairwise only", "Plurality and Borda", "Plurality only", "Plurality and Elimination"],a:2,ex:"B is the Condorcet candidate. Winners: Plurality C, Borda B, Pairwise B, Elimination B. Any method not electing B violates Condorcet here."},
+{s:"vprob",t:"ps",q:"[Election 8] 12 voters B>A>C; 10 voters C>B>A; 8 voters C>A>B; 11 voters A>B>C. Can the MAJORITY criterion be violated in this election?",o:["Yes", "No — no candidate has a majority of 1st-place votes"],a:1,ex:"Majority = 21; first places: A 11, B 12, C 18. Nobody qualifies, so the criterion doesn't apply."},
+{s:"vprob",t:"ps",q:"[Election 9] 13 voters B>C>A>D; 5 voters C>D>B>A; 4 voters C>A>B>D; 4 voters A>D>B>C; 6 voters C>A>D>B. Who wins by PLURALITY?",o:["A", "B", "C", "D"],a:2,ex:"First-place counts: A 4, B 13, C 15, D 0."},
+{s:"vprob",t:"ps",q:"[Election 9] 13 voters B>C>A>D; 5 voters C>D>B>A; 4 voters C>A>B>D; 4 voters A>D>B>C; 6 voters C>A>D>B. Who wins by the BORDA COUNT (1st = 4 pts)?",o:["A", "B", "C", "D"],a:2,ex:"Totals: A 77, B 84, C 103, D 56. Check: sum = 32×10 = 320."},
+{s:"vprob",t:"ps",q:"[Election 9] 13 voters B>C>A>D; 5 voters C>D>B>A; 4 voters C>A>B>D; 4 voters A>D>B>C; 6 voters C>A>D>B. Who wins by PAIRWISE COMPARISONS?",o:["A", "B", "C", "D"],a:1,ex:"Points: A 1, B 3, C 2, D 0 (6 matchups)."},
+{s:"vprob",t:"ps",q:"[Election 9] 13 voters B>C>A>D; 5 voters C>D>B>A; 4 voters C>A>B>D; 4 voters A>D>B>C; 6 voters C>A>D>B. Who wins by PLURALITY WITH ELIMINATION?",o:["A", "B", "C", "D"],a:1,ex:"Majority = 17. Rounds: (A 4, B 13, C 15, D 0) → (A 4, B 13, C 15) → (B 17, C 15)."},
+{s:"vprob",t:"ps",q:"[Election 9] 13 voters B>C>A>D; 5 voters C>D>B>A; 4 voters C>A>B>D; 4 voters A>D>B>C; 6 voters C>A>D>B. B beats every other candidate head-to-head. Which methods VIOLATE the Condorcet criterion in this election?",o:["Plurality and Borda", "All four", "Borda only", "Borda and Elimination"],a:0,ex:"B is the Condorcet candidate. Winners: Plurality C, Borda C, Pairwise B, Elimination B. Any method not electing B violates Condorcet here."},
+{s:"vprob",t:"ps",q:"[Election 9] 13 voters B>C>A>D; 5 voters C>D>B>A; 4 voters C>A>B>D; 4 voters A>D>B>C; 6 voters C>A>D>B. Can the MAJORITY criterion be violated in this election?",o:["Yes", "No — no candidate has a majority of 1st-place votes"],a:1,ex:"Majority = 17; first places: A 4, B 13, C 15, D 0. Nobody qualifies, so the criterion doesn't apply."},
+{s:"vprob",t:"ps",q:"[Election 10] 14 voters B>D>C>A; 4 voters D>B>A>C; 12 voters A>C>D>B. Who wins by PLURALITY?",o:["A", "B", "C", "D"],a:1,ex:"First-place counts: A 12, B 14, C 0, D 4."},
+{s:"vprob",t:"ps",q:"[Election 10] 14 voters B>D>C>A; 4 voters D>B>A>C; 12 voters A>C>D>B. Who wins by the BORDA COUNT (1st = 4 pts)?",o:["A", "B", "C", "D"],a:3,ex:"Totals: A 70, B 80, C 68, D 82. Check: sum = 30×10 = 300."},
+{s:"vprob",t:"ps",q:"[Election 10] 14 voters B>D>C>A; 4 voters D>B>A>C; 12 voters A>C>D>B. Who wins by PAIRWISE COMPARISONS?",o:["A", "B", "C", "D"],a:3,ex:"Points: A 1, B 2, C 0, D 3 (6 matchups)."},
+{s:"vprob",t:"ps",q:"[Election 10] 14 voters B>D>C>A; 4 voters D>B>A>C; 12 voters A>C>D>B. Who wins by PLURALITY WITH ELIMINATION?",o:["A", "B", "C", "D"],a:1,ex:"Majority = 16. Rounds: (A 12, B 14, C 0, D 4) → (A 12, B 14, D 4) → (A 12, B 18)."},
+{s:"vprob",t:"ps",q:"[Election 10] 14 voters B>D>C>A; 4 voters D>B>A>C; 12 voters A>C>D>B. D beats every other candidate head-to-head. Which methods VIOLATE the Condorcet criterion in this election?",o:["Plurality and Elimination", "Plurality and Borda", "Borda and Elimination", "None of them"],a:0,ex:"D is the Condorcet candidate. Winners: Plurality B, Borda D, Pairwise D, Elimination B. Any method not electing D violates Condorcet here."},
+{s:"vprob",t:"ps",q:"[Election 10] 14 voters B>D>C>A; 4 voters D>B>A>C; 12 voters A>C>D>B. Can the MAJORITY criterion be violated in this election?",o:["Yes", "No — no candidate has a majority of 1st-place votes"],a:1,ex:"Majority = 16; first places: A 12, B 14, C 0, D 4. Nobody qualifies, so the criterion doesn't apply."},
+{s:"vprob",t:"ps",q:"[Election 11] 12 voters B>A>C; 9 voters C>B>A; 13 voters A>B>C; 6 voters A>C>B. Who wins by PLURALITY?",o:["A", "B", "C"],a:0,ex:"First-place counts: A 19, B 12, C 9."},
+{s:"vprob",t:"ps",q:"[Election 11] 12 voters B>A>C; 9 voters C>B>A; 13 voters A>B>C; 6 voters A>C>B. Who wins by the BORDA COUNT (1st = 3 pts)?",o:["A", "B", "C"],a:0,ex:"Totals: A 90, B 86, C 64. Check: sum = 40×6 = 240."},
+{s:"vprob",t:"ps",q:"[Election 11] 12 voters B>A>C; 9 voters C>B>A; 13 voters A>B>C; 6 voters A>C>B. Who wins by PAIRWISE COMPARISONS?",o:["A", "B", "C"],a:1,ex:"Points: A 1, B 2, C 0 (3 matchups)."},
+{s:"vprob",t:"ps",q:"[Election 11] 12 voters B>A>C; 9 voters C>B>A; 13 voters A>B>C; 6 voters A>C>B. Who wins by PLURALITY WITH ELIMINATION?",o:["A", "B", "C"],a:1,ex:"Majority = 21. Rounds: (A 19, B 12, C 9) → (A 19, B 21)."},
+{s:"vprob",t:"ps",q:"[Election 11] 12 voters B>A>C; 9 voters C>B>A; 13 voters A>B>C; 6 voters A>C>B. B beats every other candidate head-to-head. Which methods VIOLATE the Condorcet criterion in this election?",o:["Plurality only", "Borda only", "All four", "Plurality and Borda"],a:3,ex:"B is the Condorcet candidate. Winners: Plurality A, Borda A, Pairwise B, Elimination B. Any method not electing B violates Condorcet here."},
+{s:"vprob",t:"ps",q:"[Election 11] 12 voters B>A>C; 9 voters C>B>A; 13 voters A>B>C; 6 voters A>C>B. Can the MAJORITY criterion be violated in this election?",o:["Yes", "No — no candidate has a majority of 1st-place votes"],a:1,ex:"Majority = 21; first places: A 19, B 12, C 9. Nobody qualifies, so the criterion doesn't apply."},
+{s:"vprob",t:"ps",q:"[Election 12] 5 voters C>B>A>D; 4 voters C>D>A>B; 11 voters B>C>A>D. Who wins by PLURALITY?",o:["A", "B", "C", "D"],a:1,ex:"First-place counts: A 0, B 11, C 9, D 0."},
+{s:"vprob",t:"ps",q:"[Election 12] 5 voters C>B>A>D; 4 voters C>D>A>B; 11 voters B>C>A>D. Who wins by the BORDA COUNT (1st = 4 pts)?",o:["A", "B", "C", "D"],a:2,ex:"Totals: A 40, B 63, C 69, D 28. Check: sum = 20×10 = 200."},
+{s:"vprob",t:"ps",q:"[Election 12] 5 voters C>B>A>D; 4 voters C>D>A>B; 11 voters B>C>A>D. Who wins by PAIRWISE COMPARISONS?",o:["A", "B", "C", "D"],a:1,ex:"Points: A 1, B 3, C 2, D 0 (6 matchups)."},
+{s:"vprob",t:"ps",q:"[Election 12] 5 voters C>B>A>D; 4 voters C>D>A>B; 11 voters B>C>A>D. Who wins by PLURALITY WITH ELIMINATION?",o:["A", "B", "C", "D"],a:1,ex:"Majority = 11. Rounds: (A 0, B 11, C 9, D 0)."},
+{s:"vprob",t:"ps",q:"[Election 12] 5 voters C>B>A>D; 4 voters C>D>A>B; 11 voters B>C>A>D. B beats every other candidate head-to-head. Which methods VIOLATE the Condorcet criterion in this election?",o:["Plurality only", "Plurality and Elimination", "Borda only", "Borda and Elimination"],a:2,ex:"B is the Condorcet candidate. Winners: Plurality B, Borda C, Pairwise B, Elimination B. Any method not electing B violates Condorcet here."},
+{s:"vprob",t:"ps",q:"[Election 12] 5 voters C>B>A>D; 4 voters C>D>A>B; 11 voters B>C>A>D. Does any method violate the MAJORITY criterion here?",o:["No", "Yes: Borda"],a:1,ex:"B has 11 of 20 first places (a majority). Borda did not elect B."},
+{s:"vprob",t:"ps",q:"[IIA] Pairwise winner is A. Candidates B, C and D withdraw; recounting A vs E gives E 12–10. Which criterion is violated?",o:["Majority", "Condorcet", "Monotonicity", "Independence of irrelevant alternatives"],a:3,ex:"Losers dropped out, no new votes, winner changed: IIA (module Example 6)."},
+{s:"vprob",t:"ps",q:"[Monotonicity] Election 1 (elimination): C wins. Before a re-vote, 4 voters move C from 2nd to 1st; nothing else changes. Now B wins. Which criterion is violated?",o:["Monotonicity", "IIA", "Majority", "Unanimity"],a:0,ex:"Changes only in C's favor made C lose (module Example 5)."},
+{s:"vprob",t:"ps",q:"Student club, first vote: 7 A>B>C, 8 B>C>A, 10 C>A>B, 4 A>C>B. Who wins by plurality with elimination?",o:["A", "B", "C", "Tie"],a:2,ex:"29 voters, majority 15. Firsts: A 11, B 8, C 10 → drop B (8 go to C) → C 18, A 11. C wins."},
+{s:"vprob",t:"ps",q:"Re-vote: 7 A>B>C, 8 B>C>A, 10 C>A>B, 4 C>A>B (the 4 A>C>B voters moved C up). Elimination winner?",o:["A", "B", "C", "Tie"],a:1,ex:"Firsts: A 7, B 8, C 14 → drop A (7 go to B) → B 15, C 14. B wins. C gained support and lost: monotonicity violated."},
+{s:"vprob",t:"ps",q:"Barangay election: 49 R>H>C>O>S, 48 H>S>O>C>R, 3 C>H>S>O>R. Plurality picks R. Which criterion does this violate?",o:["Majority", "Condorcet", "IIA", "Monotonicity"],a:1,ex:"H beats R 51–49 and everyone else, so H is the Condorcet candidate. R has 49%, not a majority, so the majority criterion isn't triggered."},
+{s:"vprob",t:"ps",q:"Board of trustees: 6 A>B>C>D, 2 B>C>D>A, 3 C>D>B>A. Who wins by Borda?",o:["A", "B", "C", "D"],a:1,ex:"A 6·4+2+3 = 29; B 6·3+2·4+3·2 = 32; C 6·2+2·3+3·4 = 30; D 6+2·2+3·3 = 19. B wins, though A had a majority (6/11): majority criterion violated."},
+{s:"vtheory",t:"mc",q:"Which method can violate the MAJORITY criterion?",o:["Plurality", "Borda count", "Pairwise comparisons", "Plurality with elimination"],a:1,ex:"Only Borda (of the four)."},
+{s:"vtheory",t:"mc",q:"Which method can violate MONOTONICITY?",o:["Plurality", "Borda count", "Pairwise comparisons", "Plurality with elimination"],a:3,ex:"Only elimination: order of elimination changes."},
+{s:"vtheory",t:"mc",q:"Which method ALWAYS satisfies the Condorcet criterion?",o:["Plurality", "Borda count", "Pairwise comparisons", "Plurality with elimination"],a:2,ex:"A Condorcet candidate wins all matchups → most points."},
+{s:"vtheory",t:"mc",q:"Which criterion can ALL four methods violate?",o:["Majority", "Condorcet", "Monotonicity", "IIA"],a:3,ex:"IIA."},
+{s:"vtheory",t:"mc",q:"Plurality can violate which criteria?",o:["Majority and monotonicity", "Condorcet and IIA", "Only majority", "None"],a:1,ex:"Plurality satisfies majority and monotonicity."},
+{s:"vtheory",t:"mc",q:"Borda count can violate which criteria?",o:["Majority, Condorcet, IIA", "Only monotonicity", "Only IIA", "None"],a:0,ex:"Borda satisfies only monotonicity of the four."},
+{s:"vtheory",t:"mc",q:"Plurality with elimination can violate which criteria?",o:["Only majority", "Condorcet, monotonicity, IIA", "Majority and Condorcet", "None"],a:1,ex:"It always satisfies majority."},
+{s:"vtheory",t:"mc",q:"Pairwise comparisons can violate which criterion?",o:["Majority", "Condorcet", "Monotonicity", "IIA"],a:3,ex:"Only IIA."},
+{s:"vtheory",t:"mc",q:"A method elects a candidate with no majority even though another candidate had a majority of first places. Which method could this be?",o:["Plurality", "Borda count", "Pairwise", "Elimination"],a:1,ex:"Only Borda can fail majority."},
+{s:"vtheory",t:"mc",q:"If a method violates the majority criterion in an election, it must also violate:",o:["Monotonicity", "Condorcet", "IIA", "Nothing else"],a:1,ex:"A majority candidate is always a Condorcet candidate, so losing them violates Condorcet too."},
+{s:"vtheory",t:"mc",q:"If a candidate has a majority of first-place votes, which methods are GUARANTEED to elect them?",o:["All four", "Plurality, pairwise, elimination", "Only plurality", "Only Borda"],a:1,ex:"Borda is the exception."},
+{s:"vtheory",t:"mc",q:"Which criterion is not about comparing two elections (can be checked from a single preference schedule)?",o:["Monotonicity", "IIA", "Condorcet", "None"],a:2,ex:"Monotonicity and IIA compare a before/after; Condorcet and majority are checked in one schedule."},
+{s:"vtheory",t:"mc",q:"Arrow's theorem lists which four conditions?",o:["Majority, Condorcet, IIA, monotonicity", "Monotonicity, IIA, unanimity, non-dictatorship", "Plurality, Borda, pairwise, elimination", "Quota, divisor, paradox, rule"],a:1,ex:"Module version."},
+{s:"bprob",t:"ps",q:"Banzhaf power distribution of [6: 4, 3, 2]?",o:["(1/3, 1/3, 1/3)", "(4/9, 1/3, 2/9)", "(3/5, 1/5, 1/5)", "(1/5, 1/5, 3/5)"],a:2,ex:"Critical counts: A 3, B 1, C 1; T = 5. Winning coalitions: 3."},
+{s:"bprob",t:"ps",q:"How many winning coalitions does [6: 4, 3, 2] have?",o:["2", "3", "4", "7"],a:1,ex:"List by size and test each total ≥ 6. Total possible coalitions = 2^3 − 1 = 7."},
+{s:"bprob",t:"ps",q:"Banzhaf power distribution of [9: 5, 4, 3, 2]?",o:["(5/14, 2/7, 3/14, 1/7)", "(1/4, 1/4, 1/4, 1/4)", "(1/6, 1/3, 1/6, 1/3)", "(1/3, 1/3, 1/6, 1/6)"],a:3,ex:"Critical counts: A 4, B 4, C 2, D 2; T = 12. Winning coalitions: 6."},
+{s:"bprob",t:"ps",q:"How many winning coalitions does [9: 5, 4, 3, 2] have?",o:["5", "6", "7", "15"],a:1,ex:"List by size and test each total ≥ 9. Total possible coalitions = 2^4 − 1 = 15."},
+{s:"bprob",t:"ps",q:"Banzhaf power distribution of [7: 4, 3, 2, 1]?",o:["(2/5, 3/10, 1/5, 1/10)", "(1/4, 1/4, 1/4, 1/4)", "(1/10, 3/10, 1/10, 1/2)", "(1/2, 3/10, 1/10, 1/10)"],a:3,ex:"Critical counts: A 5, B 3, C 1, D 1; T = 10. Winning coalitions: 5."},
+{s:"bprob",t:"ps",q:"How many winning coalitions does [7: 4, 3, 2, 1] have?",o:["4", "5", "6", "15"],a:1,ex:"List by size and test each total ≥ 7. Total possible coalitions = 2^4 − 1 = 15."},
+{s:"bprob",t:"ps",q:"Banzhaf power distribution of [11: 6, 5, 4, 2]?",o:["(1/3, 1/3, 1/6, 1/6)", "(6/17, 5/17, 4/17, 2/17)", "(1/4, 1/4, 1/4, 1/4)", "(1/6, 1/3, 1/6, 1/3)"],a:0,ex:"Critical counts: A 4, B 4, C 2, D 2; T = 12. Winning coalitions: 6."},
+{s:"bprob",t:"ps",q:"How many winning coalitions does [11: 6, 5, 4, 2] have?",o:["5", "6", "7", "15"],a:1,ex:"List by size and test each total ≥ 11. Total possible coalitions = 2^4 − 1 = 15."},
+{s:"bprob",t:"ps",q:"Banzhaf power distribution of [10: 5, 4, 3, 2, 1]?",o:["(1/12, 1/4, 1/6, 1/6, 1/3)", "(1/5, 1/5, 1/5, 1/5, 1/5)", "(1/3, 4/15, 1/5, 2/15, 1/15)", "(1/3, 1/4, 1/6, 1/6, 1/12)"],a:3,ex:"Critical counts: A 8, B 6, C 4, D 4, E 2; T = 24. Winning coalitions: 10."},
+{s:"bprob",t:"ps",q:"How many winning coalitions does [10: 5, 4, 3, 2, 1] have?",o:["9", "10", "11", "31"],a:1,ex:"List by size and test each total ≥ 10. Total possible coalitions = 2^5 − 1 = 31."},
+{s:"bprob",t:"ps",q:"Banzhaf power distribution of [12: 7, 5, 3, 2]?",o:["(1/10, 3/10, 1/10, 1/2)", "(1/4, 1/4, 1/4, 1/4)", "(1/2, 3/10, 1/10, 1/10)", "(7/17, 5/17, 3/17, 2/17)"],a:2,ex:"Critical counts: A 5, B 3, C 1, D 1; T = 10. Winning coalitions: 5."},
+{s:"bprob",t:"ps",q:"How many winning coalitions does [12: 7, 5, 3, 2] have?",o:["4", "5", "6", "15"],a:1,ex:"List by size and test each total ≥ 12. Total possible coalitions = 2^4 − 1 = 15."},
+{s:"bprob",t:"ps",q:"Banzhaf power distribution of [14: 8, 6, 4, 2]?",o:["(1/10, 3/10, 1/10, 1/2)", "(2/5, 3/10, 1/5, 1/10)", "(1/2, 3/10, 1/10, 1/10)", "(1/4, 1/4, 1/4, 1/4)"],a:2,ex:"Critical counts: A 5, B 3, C 1, D 1; T = 10. Winning coalitions: 5."},
+{s:"bprob",t:"ps",q:"How many winning coalitions does [14: 8, 6, 4, 2] have?",o:["4", "5", "6", "15"],a:1,ex:"List by size and test each total ≥ 14. Total possible coalitions = 2^4 − 1 = 15."},
+{s:"bprob",t:"ps",q:"Banzhaf power distribution of [16: 9, 7, 5, 3]?",o:["(1/10, 3/10, 1/10, 1/2)", "(1/4, 1/4, 1/4, 1/4)", "(3/8, 7/24, 5/24, 1/8)", "(1/2, 3/10, 1/10, 1/10)"],a:3,ex:"Critical counts: A 5, B 3, C 1, D 1; T = 10. Winning coalitions: 5."},
+{s:"bprob",t:"ps",q:"How many winning coalitions does [16: 9, 7, 5, 3] have?",o:["4", "5", "6", "15"],a:1,ex:"List by size and test each total ≥ 16. Total possible coalitions = 2^4 − 1 = 15."},
+{s:"bprob",t:"ps",q:"Banzhaf power distribution of [13: 6, 5, 4, 3, 2]?",o:["(3/10, 1/4, 1/5, 3/20, 1/10)", "(1/12, 1/4, 1/6, 1/6, 1/3)", "(1/5, 1/5, 1/5, 1/5, 1/5)", "(1/3, 1/4, 1/6, 1/6, 1/12)"],a:3,ex:"Critical counts: A 8, B 6, C 4, D 4, E 2; T = 24. Winning coalitions: 10."},
+{s:"bprob",t:"ps",q:"How many winning coalitions does [13: 6, 5, 4, 3, 2] have?",o:["9", "10", "11", "31"],a:1,ex:"List by size and test each total ≥ 13. Total possible coalitions = 2^5 − 1 = 31."},
+{s:"bprob",t:"ps",q:"Banzhaf power distribution of [8: 5, 3, 2, 1]?",o:["(1/10, 3/10, 1/10, 1/2)", "(1/4, 1/4, 1/4, 1/4)", "(5/11, 3/11, 2/11, 1/11)", "(1/2, 3/10, 1/10, 1/10)"],a:3,ex:"Critical counts: A 5, B 3, C 1, D 1; T = 10. Winning coalitions: 5."},
+{s:"bprob",t:"ps",q:"How many winning coalitions does [8: 5, 3, 2, 1] have?",o:["4", "5", "6", "15"],a:1,ex:"List by size and test each total ≥ 8. Total possible coalitions = 2^4 − 1 = 15."},
+{s:"bprob",t:"ps",q:"Banzhaf power distribution of [5: 3, 2, 1, 1]?",o:["(1/2, 3/10, 1/10, 1/10)", "(1/10, 3/10, 1/10, 1/2)", "(3/7, 2/7, 1/7, 1/7)", "(1/4, 1/4, 1/4, 1/4)"],a:0,ex:"Critical counts: A 5, B 3, C 1, D 1; T = 10. Winning coalitions: 5."},
+{s:"bprob",t:"ps",q:"How many winning coalitions does [5: 3, 2, 1, 1] have?",o:["4", "5", "6", "15"],a:1,ex:"List by size and test each total ≥ 5. Total possible coalitions = 2^4 − 1 = 15."},
+{s:"bprob",t:"ps",q:"Banzhaf power distribution of [10: 6, 4, 3, 2]?",o:["(1/10, 3/10, 1/10, 1/2)", "(2/5, 4/15, 1/5, 2/15)", "(1/4, 1/4, 1/4, 1/4)", "(1/2, 3/10, 1/10, 1/10)"],a:3,ex:"Critical counts: A 5, B 3, C 1, D 1; T = 10. Winning coalitions: 5."},
+{s:"bprob",t:"ps",q:"How many winning coalitions does [10: 6, 4, 3, 2] have?",o:["4", "5", "6", "15"],a:1,ex:"List by size and test each total ≥ 10. Total possible coalitions = 2^4 − 1 = 15."},
+{s:"bprob",t:"ps",q:"Four players, no dictator and no veto power. P1 has Banzhaf index 1/2. What is P4's index?",o:["1/6", "1/4", "1/12", "0"],a:0,ex:"By Tolle's theorem the only 4-player no-veto distributions are (1/4,1/4,1/4,1/4), (5/12,1/4,1/4,1/12), (1/2,1/6,1/6,1/6), (1/3,1/3,1/6,1/6), (1/3,1/3,1/3,0). Only one has 1/2 → P4 = 1/6. (If veto were allowed, P4 could be 1/10 or 0, e.g. [5:3,2,1,1] or [6:3,3,1,1].)"},
+{s:"bprob",t:"ps",q:"Four players, no veto. P1's index is 5/12. What are the other indices?",o:["(1/4, 1/4, 1/12)", "(1/6, 1/6, 1/4)", "(1/3, 1/6, 1/12)", "(7/36 each)"],a:0,ex:"Tolle: (5/12, 1/4, 1/4, 1/12)."},
+{s:"bprob",t:"ps",q:"Four players, no veto. One player is a dummy. The others have index:",o:["1/3 each", "1/4 each", "1/2, 1/4, 1/4", "Cannot tell"],a:0,ex:"Tolle: (1/3, 1/3, 1/3, 0)."},
+{s:"bprob",t:"ps",q:"Four players, no veto, and P1 and P2 each have 1/3 with no dummy. P3 and P4 have:",o:["1/6 each", "1/3 and 0", "1/4 each", "1/12 each"],a:0,ex:"Tolle: (1/3, 1/3, 1/6, 1/6)."},
+{s:"bprob",t:"ps",q:"Three players, no dictator and no veto. What is every player's index?",o:["1/3", "1/2", "1/4", "Depends on weights"],a:0,ex:"Any two win → (1/3, 1/3, 1/3)."},
+{s:"bprob",t:"ps",q:"Three players; P1 has veto power but is not a dictator; P2 and P3 alone cannot win together. P1's index?",o:["3/5", "1/3", "1/2", "2/3"],a:0,ex:"Winning: P1P2, P1P3, P1P2P3 → P1 critical 3, P2 1, P3 1 → 3/5."},
+{s:"bprob",t:"ps",q:"A committee of 5 equal members uses majority (3 votes). Each member's power?",o:["1/5", "1/3", "3/10", "Depends"],a:0,ex:"Symmetric: equal power 1/5."},
+{s:"bprob",t:"ps",q:"In [q: w1,…,wn] a player has weight ≥ q. Every other player's index is:",o:["0", "1/n", "1/2", "Cannot tell"],a:0,ex:"A dictator: everyone else is a dummy."},
 {s:"sx",t:"mc",q:"[2019 Final #1] Playfair's Axiom states: through P not on l, there exist at least two lines through P parallel to l.",o:["True","False"],a:1,ex:"Playfair says EXACTLY ONE parallel. 'At least two' is the hyperbolic postulate."},
 {s:"sx",t:"mc",q:"[#2] All similar triangles are congruent triangles.",o:["True","False"],a:1,ex:"Not always: in Euclidean geometry similar triangles can differ in size. (Only in hyperbolic/elliptic does similar ⇒ congruent.) 'Always true' items fail if any geometry breaks them."},
 {s:"sx",t:"mc",q:"[#3] Two figures are topologically equivalent if one can be stretched, shrunk, twisted or bent into the same shape as the other.",o:["True","False"],a:0,ex:"That's the definition."},
@@ -1639,25 +1665,6 @@ const Q=[
 {s:"sx",t:"mc",q:"[#38] The method where every candidate is matched one-to-one with every other:",o:["Borda count","Plurality","Pairwise comparison","Plurality with elimination","None of these"],a:2,ex:"Pairwise comparisons."},
 {s:"sx",t:"mc",q:"[#39] A player whose desertion turns a winning coalition into a losing one is:",o:["A dummy","A dictator","A player with veto power","A critical player","None of these"],a:3,ex:"Critical (pivotal) player. Veto power means critical in EVERY winning coalition, a stronger condition."},
 {s:"sx",t:"ps",q:"[#40] With 3 players, how many coalitions can be formed?",o:["3","6","8","9","None of these"],a:4,ex:"Module 9 formula: 2³ − 1 = 7 (the empty set isn't a coalition). 7 isn't listed → E. Only if your instructor counts the empty coalition would it be 8 (C); follow the module's 2ᴺ − 1."},
-{s:"m5",t:"mc",q:"Why was the Babylonian numeral for 61 easy to confuse with 3,601?",o:["They used base 10","They had no consistent zero placeholder","They used letters","They wrote right to left"],a:1,ex:"Without a zero, an empty 60s place couldn't be shown, so 1,1 and 1,0,1 looked alike."},
-{s:"m5",t:"mc",q:"Why does base 60 survive in time and angle measurement?",o:["60 is prime","60 has many divisors, so fractions of an hour or circle are whole numbers","It was the Roman base","Computers use it"],a:1,ex:"60 divides evenly by 2, 3, 4, 5, 6, 10, 12, 15, 20, 30."},
-{s:"m5",t:"mc",q:"Which Roman numeral is correctly written for 49?",o:["IL","XLIX","XXXXIX","IXL"],a:1,ex:"40 = XL, 9 = IX. I may only precede V and X."},
-{s:"m5",t:"ps",q:"Convert 2104 (base 5) to decimal.",o:["279","2104","154","529"],a:0,ex:"2·125 + 1·25 + 0·5 + 4 = 279."},
-{s:"m5",t:"ps",q:"Convert 1011 (base 2) to decimal.",o:["9","11","13","1011"],a:1,ex:"8 + 0 + 2 + 1 = 11."},
-{s:"m5",t:"ps",q:"Express 1,326 in base 60 digits.",o:["22, 6","13, 26","2, 2, 6","1, 3, 26"],a:0,ex:"1326 = 22·60 + 6."},
-{s:"m5",t:"mc",q:"Why must every fraction have a terminating or repeating decimal?",o:["Fractions are small","Long division has finitely many possible remainders, so one must repeat","Because of π","All decimals repeat"],a:1,ex:"Dividing by n leaves only n possible remainders."},
-{s:"m5",t:"mc",q:"Which set first allows a solution to 3x = 2?",o:["Natural","Integers","Rationals","Irrationals"],a:2,ex:"x = 2/3 is rational."},
-{s:"m5",t:"mc",q:"Why is 1 not considered prime?",o:["It is even","To keep prime factorization unique","It has two factors","It is negative"],a:1,ex:"If 1 were prime, 6 = 2·3 = 1·2·3 = … would have endless factorizations."},
-{s:"m5",t:"ps",q:"What day is 100 days after a Monday?",o:["Tuesday","Wednesday","Thursday","Monday"],a:1,ex:"100 mod 7 = 2."},
-{s:"m5",t:"ps",q:"Find the inverse of 7 mod 26.",o:["15","11","19","3"],a:0,ex:"7 × 15 = 105 = 4·26 + 1."},
-{s:"m5",t:"ps",q:"Encrypt H (8) with y = 5x + 8 mod 26 (A = 1 … Z = 0).",o:["V","H","P","Q"],a:0,ex:"5·8 + 8 = 48 ≡ 22 = V."},
-{s:"m5",t:"mc",q:"Why is the affine cipher easy to break?",o:["It uses primes","Only 12 × 26 = 312 possible keys, and letter frequencies survive","It needs a computer","It has no inverse"],a:1,ex:"A brute-force search or frequency analysis cracks it quickly."},
-{s:"m5",t:"mc",q:"The row sums of Pascal's triangle are:",o:["Fibonacci numbers","Powers of 2","Squares","Primes"],a:1,ex:"Each item is in or out: 2ⁿ subsets."},
-{s:"m5",t:"mc",q:"The ratio 34/21 is closest to:",o:["1.5","1.619","2","3.14"],a:1,ex:"Consecutive Fibonacci ratios approach φ ≈ 1.618."},
-{s:"m5",t:"mc",q:"The golden ratio φ satisfies:",o:["φ² = φ + 1","φ² = 2","φ = π/2","φ² = φ − 1"],a:0,ex:"From r = 1 + 1/r."},
-{s:"m5",t:"mc",q:"Sunflower seed spirals are best explained by:",o:["Seeds placed at a turn near 137.5° (golden angle), packing efficiently","Random growth","Euclid's postulates","Pascal's triangle"],a:0,ex:"The golden-angle packing is the leading explanation."},
-{s:"m5",t:"mc",q:"The letter S has which symmetry?",o:["Reflection only","Rotational symmetry of order 2","No symmetry","Order 4 rotation"],a:1,ex:"Turning 180° maps S onto itself."},
-{s:"m5",t:"mc",q:"Every frieze pattern has which symmetry?",o:["Rotation","Translation","Horizontal reflection","Vertical reflection"],a:1,ex:"A frieze repeats along a strip by definition."},
 {s:"m8",t:"mc",q:"Why does an octave (2:1) sound consonant?",o:["It is loud","The waves line up every cycle of the lower note","It uses fractals","It is dissonant"],a:1,ex:"Simple ratios mean the wave peaks coincide often, with no beating."},
 {s:"m8",t:"mc",q:"A perfect fifth has frequency ratio:",o:["2:1","3:2","4:3","16:15"],a:1,ex:"3:2."},
 {s:"m8",t:"mc",q:"What causes the rough sound of dissonance?",o:["Beats from waves drifting in and out of step","High volume","Rotation","Augmentation"],a:0,ex:"Near-equal frequencies interfere and pulse."},
@@ -1741,30 +1748,6 @@ const Q=[
 {s:"exam",t:"mc",q:"The triangle angle sum is less than 180° in:",o:["Euclidean geometry","Hyperbolic geometry","Elliptic geometry","All geometries"],a:1,ex:"Negative curvature pinches the corners."},
 {s:"exam",t:"mc",q:"Which is an undefined term in geometry?",o:["Triangle","Circle","Point","Angle"],a:2,ex:"Point, line and plane are undefined."},
 {s:"exam",t:"mc",q:"The Poincaré disk is a model of:",o:["Elliptic geometry","Hyperbolic geometry","Euclidean geometry","Topology"],a:1,ex:"Points inside the disk; lines are diameters and arcs perpendicular to the boundary."},
-{s:"m5",t:"mc",q:"Which numeration system is positional with base 60?",o:["Egyptian","Roman","Babylonian","Chinese rod"],a:2,ex:"Babylonian sexagesimal; it survives in minutes, seconds and 360°."},
-{s:"m5",t:"mc",q:"Which system is additive with no place value and hieroglyphs for powers of 10?",o:["Egyptian","Babylonian","Hindu-Arabic","Binary"],a:0,ex:"Egyptian, c. 3000 BC (coiled rope = 100, bent finger = 10,000)."},
-{s:"m5",t:"mc",q:"Why are our numerals called Hindu-Arabic?",o:["Invented by Arabs only","Created by Hindu mathematicians, spread by Arabs","From Babylon","Roman origin"],a:1,ex:"Hindu origin (6th–7th c.), adopted and spread by Arabs around 800 AD."},
-{s:"m5",t:"mc",q:"Digits used in octal (base 8):",o:["0–8","1–8","0–7","0–9"],a:2,ex:"Base b uses 0 to b − 1. (The module's '0 to 8' is a slip.)"},
-{s:"m5",t:"mc",q:"Which number is irrational?",o:["0.333…","22/7","√2","0.125"],a:2,ex:"Non-terminating and non-repeating."},
-{s:"m5",t:"mc",q:"Which is neither prime nor composite?",o:["0 only","1","2","9"],a:1,ex:"1 has only one factor."},
-{s:"m5",t:"mc",q:"Which real-number axiom can fail in ℤₙ?",o:["Closure","Commutativity","Additive inverses","Multiplicative inverses for all nonzero elements"],a:3,ex:"E.g., 2 has no inverse mod 26."},
-{s:"m5",t:"mc",q:"Adding the shallow diagonals of Pascal's triangle gives:",o:["Powers of 2","Fibonacci numbers","Primes","Squares"],a:1,ex:"Shallow diagonals sum to 1, 1, 2, 3, 5, 8, … (row sums give powers of 2)."},
-{s:"m5",t:"mc",q:"Ratios of consecutive Fibonacci numbers approach:",o:["π","e","about 1.618 (golden ratio)","2"],a:2,ex:"8/5 = 1.6, 13/8 = 1.625, 21/13 ≈ 1.615 → φ ≈ 1.618."},
-{s:"m5",t:"mc",q:"How many distinct one-color frieze patterns exist?",o:["4","7","17","Infinitely many"],a:1,ex:"Seven. (17 is the count for wallpaper patterns in 2D.)"},
-{s:"m5",t:"mc",q:"A snowflake typically has how many axes of reflectional symmetry?",o:["2","5","6","12"],a:2,ex:"Six: three through opposite arms, three between."},
-{s:"m5",t:"id",q:"Study of encoding and decoding messages.",acc:["cryptography","cryptology"],ex:"Cryptography."},
-{s:"m5",t:"id",q:"Base-60 system name.",acc:["sexagesimal","sexagesimal system"],ex:"Sexagesimal."},
-{s:"m5",t:"id",q:"Symmetry where a figure looks the same after turning about a center.",acc:["rotational","rotational symmetry","radial","radial symmetry"],ex:"Rotational (radial) symmetry."},
-{s:"m5",t:"id",q:"A strip with a repeating symmetric design.",acc:["frieze","frieze pattern","frieze patterns"],ex:"Frieze pattern."},
-{s:"m5",t:"id",q:"Write 2026 in Roman numerals.",acc:["mmxxvi"],ex:"MM (2000) + XX (20) + VI (6) = MMXXVI."},
-{s:"m5",t:"ps",q:"Compute 9 + 5 in ℤ₁₂ (clock arithmetic).",o:["14","2","4","0"],a:1,ex:"14 mod 12 = 2."},
-{s:"m5",t:"ps",q:"Multiplicative inverse of 3 in ℤ₂₆?",o:["9","13","3","none"],a:0,ex:"3 · 9 = 27 ≡ 1 (mod 26)."},
-{s:"m5",t:"ps",q:"Which a CANNOT be used in y = ax + b (mod 26)?",o:["5","7","13","25"],a:2,ex:"gcd(13, 26) = 13 ≠ 1, so 13 has no inverse and decryption fails."},
-{s:"m5",t:"ps",q:"Affine cipher y = 3x + 5 (mod 26), A = 1 … Z = 0. Encrypt M (13).",o:["R","P","Q","S"],a:0,ex:"3·13 + 5 = 44 ≡ 18 = R."},
-{s:"m5",t:"ps",q:"Decrypt R (18) for y = 3x + 5 (mod 26), using 3⁻¹ = 9.",o:["M","N","L","K"],a:0,ex:"x = 9(18 − 5) = 117 ≡ 13 = M."},
-{s:"m5",t:"ps",q:"Binary 101101 in decimal?",o:["45","43","90","37"],a:0,ex:"32 + 8 + 4 + 1 = 45."},
-{s:"m5",t:"ps",q:"A figure's smallest rotation that preserves it is 40°. Its order of rotation:",o:["4","9","40","8"],a:1,ex:"360 / 40 = 9."},
-{s:"m5",t:"ps",q:"Babylonian base-60 digits 1, 2, 30 represent which decimal number?",o:["3750","132","1230","3630"],a:0,ex:"1·3600 + 2·60 + 30 = 3750."},
 {s:"m6",t:"mc",q:"Which is the parallel postulate in Playfair's form?",o:["All right angles are equal","Through P not on l there is exactly one parallel to l","A circle can be drawn with any center","Two points determine a line"],a:1,ex:"Playfair's axiom is equivalent to Euclid's 5th postulate."},
 {s:"m6",t:"mc",q:"In hyperbolic geometry, the angles of a triangle sum to:",o:["Exactly 180°","Less than 180°","More than 180°","360°"],a:1,ex:"Hyperbolic: < 180°. Elliptic: > 180°."},
 {s:"m6",t:"mc",q:"Which geometry has NO parallel lines?",o:["Euclidean","Hyperbolic","Elliptic","Projective only"],a:2,ex:"On a sphere every two great circles meet."},
@@ -1957,7 +1940,7 @@ const Q=[
 ];
 
 /* ---------- quiz engine ---------- */
-const SEC={sx:"2019 Samplex",exam:"Exam-style",m5:"M5 Numbers",m6:"M6 Shapes",m8:"M8 Arts",vote:"Voting",power:"Weighted voting",appo:"Apportionment",m12:"M12 Issues"};
+const SEC={sx:"2019 Samplex",exam:"Exam-style",vprob:"Voting problems",vtheory:"Methods vs criteria",bprob:"Banzhaf problems",m6:"M6 Shapes",m8:"M8 Arts",vote:"Voting",power:"Weighted voting",appo:"Apportionment",m12:"M12 Issues"};
 const FMT={mc:"Multiple choice",id:"Identification",ps:"Problem solving"};
 let st=store.get('m10quiz',{ans:{}});
 let qf={sec:new Set(Object.keys(SEC)),fmt:new Set(Object.keys(FMT)),missed:false,order:Q.map((_,i)=>i),cur:0};
@@ -2185,42 +2168,15 @@ solveVote();solvePower(false);solveAppo();
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const TF=b=>b?'T':'F';
-/* ---- bases ---- */
-const ROM=[[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']];
-const roman=n=>{if(n<1||n>3999)return'— (Roman numerals cover 1–3999)';let s='';for(const[v,r]of ROM)while(n>=v){s+=r;n-=v}return s};
-function steps(n,b){if(n===0)return'0';const out=[];let x=n;while(x>0){out.push(`${x} ÷ ${b} = ${Math.floor(x/b)} r ${(x%b).toString(b).toUpperCase()}`);x=Math.floor(x/b)}return out.join('<br>')+'<br><em>Read remainders bottom → top</em>'}
-function babylon(n){if(n===0)return'0';const d=[];let x=n;while(x>0){d.unshift(x%60);x=Math.floor(x/60)}return d.join(' , ')+` &nbsp;(base-60 digits; ${d.map((v,i)=>`${v}×60<sup>${d.length-1-i}</sup>`).join(' + ')})`}
-function conv(){const n=parseInt($('bNum').value,10);const out=$('bOut');if(isNaN(n)||n<0||n>1e9){out.innerHTML='<div class="fb bad"><strong>Enter</strong>a whole number from 0 to 1,000,000,000.</div>';return}
- const digits=String(n).split('');const exp=digits.map((d,i)=>`${d}·10<sup>${digits.length-1-i}</sup>`).join(' + ');
- out.innerHTML=`<div class="tablewrap"><table><thead><tr><th>System</th><th>Representation</th><th>How</th></tr></thead><tbody>
- <tr><td>Hindu-Arabic (expanded)</td><td>${n}</td><td>${exp}</td></tr>
- <tr><td>Binary (base 2)</td><td class="mono">${n.toString(2)}</td><td class="mono" style="font-size:.82rem">${n<=4096?steps(n,2):'repeated ÷ 2'}</td></tr>
- <tr><td>Octal (base 8, digits 0–7)</td><td class="mono">${n.toString(8)}</td><td class="mono" style="font-size:.82rem">${steps(n,8)}</td></tr>
- <tr><td>Hexadecimal (base 16)</td><td class="mono">${n.toString(16).toUpperCase()}</td><td class="mono" style="font-size:.82rem">${steps(n,16)}</td></tr>
- <tr><td>Babylonian (base 60)</td><td>${babylon(n)}</td><td>Positional; each "digit" was built from unit and ten wedges</td></tr>
- <tr><td>Roman</td><td class="mono">${roman(n)}</td><td>Additive with subtractive pairs (IV, IX, XL, XC, CD, CM); no zero</td></tr>
- <tr><td>Tally</td><td>${n<=60?'𝍸'.repeat(Math.floor(n/5))+'|'.repeat(n%5):'too long, which is the point'}</td><td>Groups of five</td></tr></tbody></table></div>`}
-$('bGo').onclick=conv;$('bNum').onkeydown=e=>{if(e.key==='Enter')conv()};conv();
 
-/* ---- cipher ---- */
-const gcd=(a,b)=>b?gcd(b,a%b):a;const inv=a=>{for(let x=1;x<26;x++)if(a*x%26===1)return x;return null};
-const goodA=[...Array(26).keys()].filter(a=>a>0&&gcd(a,26)===1);$('cA').innerHTML=goodA.map(a=>`<option${a===3?' selected':''}>${a}</option>`).join('');
-const L2N=ch=>{const c=ch.charCodeAt(0)-64;return c===26?0:c},N2L=n=>n===0?'Z':String.fromCharCode(64+n);const mod=(x,m=26)=>((x%m)+m)%m;
-function cipher(dec){const a=+$('cA').value,b=mod(parseInt($('cB').value,10)||0),ai=inv(a);const msg=$('cMsg').value.toUpperCase();const rows=[];let res='';
- for(const ch of msg){if(!/[A-Z]/.test(ch)){res+=ch;continue}const x=L2N(ch);const y=dec?mod(ai*(x-b)):mod(a*x+b);res+=N2L(y);
-  if(rows.length<12)rows.push([ch,x,dec?`${ai}·(${x} − ${b}) = ${ai*(x-b)} ≡ ${y}`:`${a}·${x} + ${b} = ${a*x+b} ≡ ${y}`,N2L(y)])}
- $('cOut').innerHTML=`<p><strong>${dec?'Decrypted':'Encrypted'}:</strong> <span class="mono" style="font-size:1.2rem">${esc(res)}</span></p><p class="mono">${dec?`Decrypt: x = a⁻¹(y − b) mod 26, with a⁻¹ = ${ai} because ${a}·${ai} = ${a*ai} ≡ 1`:`Encrypt: y = ${a}x + ${b} mod 26`}</p><div class="tablewrap"><table><thead><tr><th>Letter</th><th>Number</th><th>Computation (mod 26)</th><th>Result</th></tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${dec?'':'<p>Press <strong>Decrypt</strong> to reverse it; the output is placed back in the message box.</p>'}`;
- $('cMsg').value=res}
-$('cEnc').onclick=()=>cipher(false);$('cDec').onclick=()=>cipher(true);
-$('cInv').innerHTML=`<p>a has an inverse mod 26 only if gcd(a, 26) = 1. Even numbers and 13 share a factor with 26 = 2 × 13, so they fail.</p><div class="tablewrap"><table><thead><tr><th>a</th>${[...Array(25)].map((_,i)=>`<th>${i+1}</th>`).join('')}</tr></thead><tbody><tr><th>a⁻¹</th>${[...Array(25)].map((_,i)=>`<td>${inv(i+1)??'—'}</td>`).join('')}</tr></tbody></table></div>`;
 }
 
 /* ================= MOCK EXAM + SEARCH + FOCUS ================= */
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const LINK={sx:'#sx-guide',exam:'#m6-traps',m5:'#m5',m6:'#m6-three',m8:'#m8-deep',vote:'#m9-society',power:'#m9-wv-exam',appo:'#m9-appo',m12:'#m12'};
-const NAME={sx:'2019 Samplex',exam:'Exam-style',m5:'M5 Numbers',m6:'M6 Geometries',m8:'M8 Arts',vote:'Voting',power:'Weighted voting',appo:'Apportionment',m12:'M12 Issues'};
+const LINK={sx:'#sx-guide',exam:'#m6-traps',vprob:'#m9-playbook',vtheory:'#m9-playbook',bprob:'#m9-playbook',m6:'#m6-three',m8:'#m8-deep',vote:'#m9-society',power:'#m9-wv-exam',appo:'#m9-appo',m12:'#m12'};
+const NAME={sx:'2019 Samplex',exam:'Exam-style',vprob:'Voting problems',vtheory:'Methods vs criteria',bprob:'Banzhaf problems',m6:'M6 Geometries',m8:'M8 Arts',vote:'Voting',power:'Weighted voting',appo:'Apportionment',m12:'M12 Issues'};
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
@@ -2229,7 +2185,7 @@ const okId=(inp,acc)=>{const x=norm(inp);return !!x&&acc.some(a=>{const y=norm(a
 function accuracy(){const st=store.get('m10quiz',{ans:{}});const r={};Object.keys(st.ans).forEach(k=>{const q=Q[k];if(!q)return;r[q.s]=r[q.s]||{c:0,n:0};r[q.s].n++;if(st.ans[k].ok)r[q.s].c++});
  (store.get('m10mock',[])).forEach(m=>Object.entries(m.by||{}).forEach(([s,v])=>{r[s]=r[s]||{c:0,n:0};r[s].c+=v.c;r[s].n+=v.n}));return r}
 function pool(f){const idx=Q.map((_,i)=>i);if(f==='exam')return idx.filter(i=>Q[i].s==='exam');if(f==='sx')return idx.filter(i=>Q[i].s==='sx');if(f==='geo')return idx.filter(i=>Q[i].s==='m6'||(Q[i].s==='exam'&&/geometr|triangle|parallel|playfair|topolog|möbius|mobius|desargues|euclid|congru|elliptic|hyperbolic|poincar|sphere|cup|undefined/i.test(Q[i].q)));
- if(f==='soc')return idx.filter(i=>['vote','power','appo'].includes(Q[i].s)||(Q[i].s==='exam'&&/vot|borda|plurality|coalition|banzhaf|condorcet|fairness|arrow|\[\d/i.test(Q[i].q)));
+ if(f==='soc')return idx.filter(i=>['vote','power','appo','vprob','vtheory','bprob'].includes(Q[i].s)||(Q[i].s==='exam'&&/vot|borda|plurality|coalition|banzhaf|condorcet|fairness|arrow|\[\d/i.test(Q[i].q)));
  if(f==='arts')return idx.filter(i=>Q[i].s==='m8'||(Q[i].s==='exam'&&/art|stewart|dance|glide|tessell|manansala|music|retro|inver|transpos|augment|escher|calatrava|war/i.test(Q[i].q)));
  if(f==='weak'){const a=accuracy();const ranked=Object.keys(NAME).map(s=>[s,a[s]&&a[s].n?a[s].c/a[s].n:0.5]).sort((x,y)=>x[1]-y[1]).slice(0,3).map(x=>x[0]);return idx.filter(i=>ranked.includes(Q[i].s))}
  return idx}
